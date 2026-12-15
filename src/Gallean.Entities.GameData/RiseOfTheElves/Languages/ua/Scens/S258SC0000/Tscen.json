@@ -1,0 +1,950 @@
+{
+  "formatVersion": 1,
+  "rows": [
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258RU0005",
+      "ID_STRING": "TITLE",
+      "TEXT": "Село Есмонія ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258SR000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ельфи Есмонії ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258SR000c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Легіони Проклятих ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258LO0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Попередження Імперії в Есмонії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258LO0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зцілення ельфів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258LO0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Допомога Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258MM0005",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне поселення",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258MM0006",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне поселення",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258MM0007",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне поселення",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258MM0008",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійський дім",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258MM000b",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Плато",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258MM000e",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Урвище",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258MM000f",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Гора",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258MM0010",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Гора",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258MM0011",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Гора",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258MM0012",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258MM0014",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258MM0015",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Розлом землі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258MM0018",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258MM0019",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійський дім",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258MM001a",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійський дім",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258SI0000",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Крамниця Іґґара",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258SI0000",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Мій товар — найкращий у цьому краї.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258SI0002",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Есмонійські найманці",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258SI0002",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Есмонійські варвари приєднаються до твоєї справи за відповідну ціну!",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258PL0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нейтрали",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258PL0000",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Немає опису раси",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258PL0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ізуель",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258PL0001",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "У юності ця могутня володарка самотужки вистояла проти армії з пекла й перемогла її, запечатавши браму, з якої вона вийшла. Після цього вона стала правителькою своїх земель.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258PL0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Сіллен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258PL0002",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ветеранка боротьби за повернення слави ельфів; ніхто не входить до лісу без її відома.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Віргілій",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "A - ВСТУП - ЕЛЬФИ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0000",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ельфійський володар  \n\"Ми маємо знайти ельфів у цьому регіоні й запропонувати їм союз. З часом Ельфійський Союз поверне собі колишню славу!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0000",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ельфійський володар \n\"Наш час тут має бути коротким. Нам треба зробити багато за малий час. Якщо зустрінемо Імперію — знищте її швидко.\" \n",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0000",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Кентавр-списник \n\"Дурень! А якщо ці ельфи, яких ми шукаємо, не захочуть приєднатися до Союзу? Що тоді — просто розвернемося й підемо?!\"",
+      "SEQ_NUM": 2
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0000",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ельфійський володар \n\"Ось тому ти не володар, а я. Досить дуріти, ти виконуватимеш мої накази й робитимеш, як я скажу!\"",
+      "SEQ_NUM": 3
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0000",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Кентавр-списник \n\"Не називай мене дурнем, мій \"володарю\", інакше відчуєш на собі мій гнів! Цьому Союзу не потрібні ці ельфи! Нам потрібна влада! Якщо ці ельфи відмовляться — що ми зробимо?!\"",
+      "SEQ_NUM": 4
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0000",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ельфійський володар  \n\"Якщо ці ельфи відхилять нашу щедру пропозицію, то в ім'я Галлеана ми зробимо те, що мусимо. Ми винищимо їх і заберемо їхні пожитки. У такі важкі часи ми не можемо бути надто щедрими!\"",
+      "SEQ_NUM": 5
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "ЕЛЬФИ - ЗАХОПЛЕННЯ - БАНТЕР",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0002",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ельф-слідопит Есмонії  \n\"Ельфійський Союз! То це правда — з темряви маленькі ельфи прагнуть зібрати силу, щоб боротися з Ордами Нежиті!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0002",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Було б розумно не говорити з нами в такому зневажливому тоні. Ельфійський Союз — це майбутнє!\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0002",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ельф-слідопит \n\"О, ми, ельфи Есмонії, думали про майбутнє. Влада! Ось що нам потрібно, а Ельфійський Союз — не більш ніж жалюгідна спроба втішити вражене самолюбство! Ми знайшли владу!\"",
+      "SEQ_NUM": 2
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0002",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Мовчати! Я більше не бажаю цього слухати. Ельфійський Союз — це сила, що створить порядок серед ельфів! Ваші цинічні слова все для мене вирішили. Ви не будете прийняті до Союзу. Натомість ви зустрінете Галлеана в потойбічному житті!\"",
+      "SEQ_NUM": 3
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "ЕЛЬФИ - ЗАХОПЛЕННЯ - ШАДІЯ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0003",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ельфійський володар Ельфійського Союзу \n\"Ці ельфи, яких ми хотіли прийняти до Союзу, зіпсовані! Ми й далі знищуватимемо цих негідників в ім'я Союзу!\" \n \n",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN002d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Русалка",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0031",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Русалка",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV000e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Z - ПЕРЕМОГА ЕЛЬФІВ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV000e",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Серфіс \n\"Ми взяли під контроль усі торгові порти в межах Меркантілу. Повідомте Серфіса, що ми можемо починати готувати флот до вторгнення у Фардейл.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN003d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Русалка",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV001a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Z - ПЕРЕМОГА ІМПЕРІЇ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV001a",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Мізраель \n\"Усі торгові порти захищено. Негайно зв'яжіться з Емрі й попросіть підтримки. Ми не дамо цим ельфам другого шансу.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV001b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "A - ВСТУП - ІМПЕРІЯ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV001b",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Солдат \n\"Сере, є донесення, що в регіоні перебуває Ельфійський Союз. Які ваші накази?\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV001b",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Лицар на пегасі  \n\"Ельфійський Союз прийшов сюди, щоб завербувати ельфів цього регіону. Сильний Ельфійський Союз не в інтересах Імперії. Ми покажемо Ельфійському Союзу, що приходити сюди було помилкою. Ми підкоримо цей край!\"\r \n",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV001c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "ІМПЕРІЯ - ЗАХОПЛЕННЯ - БАНТЕР",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV001c",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Есмонійський кентавр-списник \n\"Схиліться перед вогняною силою Легіонів Проклятих! В обмін на їхній захист ми залишимося вільними від Імперії та розваленого Ельфійського Союзу!\" \n",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV001d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "ІМПЕРІЯ - ЗАХОПЛЕННЯ - ШАДІЯ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV001d",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Есмонійський ельф-слідопит  \n\"Імперія мусить негайно піти, інакше буде звільнено велике зло, якщо ви залишитеся!\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV001d",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Лицар на пегасі \n\"Про яке зло ти говориш? Втім, це неважливо: Імперія забере Есмонію собі! Яким би не було зло, про яке ти кажеш, ми його знищимо!\" \n",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV001e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "ІМПЕРІЯ - ЗАХОПЛЕННЯ - ДИЯВОЛ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV001e",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Архідиявол \n\"Есмонія та ельфи належать Легіонам Проклятих! Наше чаклунство й чари подбають, щоб ніхто з тих, хто нам протистоїть, не вцілів!\" \n",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV001f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Попередження Есмонії Імперії ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV001f",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Есмонійський кентавр-ударник \n\"Есмонія не хоче бачити тут Імперію. Ідіть мирно зараз, або ми оголосимо війну! Ми захистимо наш край!\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0020",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зцілення Імперії ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0020",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ангел \n\"Я прийшов із посланням! Ці води мають очищувальні властивості. Вони зцілять ваші рани! Заради слави Імперії всіх ельфів має бути знищено. Їхня вірність не має значення!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0021",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Цілющі води Імперії ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0022",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Цілющі води ельфів 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0022",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Есмонійський кентавр-мандрівник \n\"Залиште нас, ми не хочемо бути частиною вашого дурного Союзу! Ми знайшли всю силу, потрібну, щоб захистити себе!\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0022",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ельфійський володар \n\"Хіба ви не бачите, що лише разом ельфи зможуть вижити в цьому божевільному світі! Ельфійський Союз — це місце, де вам належить бути! Лише разом, як єдине ціле, ми зможемо встояти перед натиском ворогів. Така воля Галлеана!\" \n \n",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0022",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Кентавр-списник Ельфійського Союзу \n\"І що тепер робитимемо, о мудрий 'володарю'? Хіба я не казав, що ці есмонійські ельфи чинитимуть опір?\" \n",
+      "SEQ_NUM": 2
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0022",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ельфійський володар \n\"Мовчи, дурню! Тут є ще щось недобре. Подумаю про це пізніше. Наразі мушу сказати: це місце благословив Галлеан. Приведи сюди наші побиті сили, і їх буде зцілено!\"",
+      "SEQ_NUM": 3
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0024",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Цілющі води ельфів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0026",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Допомога Легіону",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0026",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Есмонійський ельф-оракул \n\"Допоможіть мені! Будь ласка, мені потрібна допомога! Врятуйте мене, і скарб у печері буде вашим!\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0026",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Баалгу, Архідиявол \n\"Цей скарб нікому не дістанеться! Маленький ельфе, ти добре зробив, що заманив їх у нашу пастку!\" \n",
+      "SEQ_NUM": 3
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0027",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Попередження жриці ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258EV0027",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Есмонійський ельф \n\"Настав час вам приєднатися до нас! Есмонія — наш дім, і він може стати вашим теж. Припиніть свої дії й прийміть, що есмонійські ельфи — ваші володарі. Прийміть життя у служінні в Есмонії!\" \n \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN004a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Русалка",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0054",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Морський змій",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0084",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кракен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0085",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Морський змій",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0087",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Торн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258FT0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Едрас",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258FT0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Есмоніат",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258FT0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ковальня Шаді",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258FT0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лігво диявола",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258FT0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Веронія",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN00d7",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Головоріз",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN00f9",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Русалка",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0124",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Русалка",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN012c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Русалка",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0139",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Русалка",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0140",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лемвере",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN014a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Наглядач",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0152",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Існілль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0154",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ервілль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0158",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Торн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258TM0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Том Вудворт",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258TM0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Східний загін Меркантілу",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258TM0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Східний загін Меркантілу",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258TM0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Східний загін Меркантілу",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN015c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Есніллен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258TM0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Південна варта Меркантілу",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258TM0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Південна варта Меркантілу",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN015e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кера'аніл",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258TM0006",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Південна варта Меркантілу",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258TM0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Північна варта Меркантілу",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0160",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Баалу",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258TM0008",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Північна варта Меркантілу",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258TM0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Північна варта Меркантілу",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258TM000a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Варта флоту",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0163",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лемвере",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258TM000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Варта флоту",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0165",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лемвере",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0169",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ела'ах",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0171",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Торн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0174",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лемвере",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN017c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ровінн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN017f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Торн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0182",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Торн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0186",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Доравен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN018a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Торн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN018e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Торн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0190",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Імбер",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0192",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Сенділл",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0197",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Торн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN0199",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лемвере",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN019c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Сола'ан",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258UN019e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Торн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258RU0001",
+      "ID_STRING": "TITLE",
+      "TEXT": "Руїни варварів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258RU0002",
+      "ID_STRING": "TITLE",
+      "TEXT": "Руйнована вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258RU0003",
+      "ID_STRING": "TITLE",
+      "TEXT": "Пертін",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S258SC0000",
+      "ID_OBJECT": "S258RU0004",
+      "ID_STRING": "TITLE",
+      "TEXT": "Вежа Легіонів ",
+      "SEQ_NUM": 0
+    }
+  ]
+}

@@ -1,0 +1,1293 @@
+{
+  "formatVersion": 1,
+  "rows": [
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215SR000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нео-носферату",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215SR000c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гноми",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215SR000d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Павуки",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215LO0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява Кракена",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215LO0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто Рівенд",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215LO0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Територія нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215LO0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява Крат'ду",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215LO0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Прибуття підкріплення",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215LO0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Рух підкріплення",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215LO0006",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява Т. Дреги Зул",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215LO0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вільне місце",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215LO0008",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Спостережна вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215LO0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява демона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215LO000a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Прохід Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215LO000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто Фенгіл",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215LO000c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Священна земля відлюдника",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215LO000d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Атака зброєносця",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215LO000e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовки",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215LO000f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вежа Зімраана",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215LO0010",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Схованка Дреги Зул",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215LO0011",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Попередження про Кракена",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215SI0000",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Вишкіл військ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215SI0000",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Заходьте, я зроблю гідних воїнів із ваших кволих солдатів.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215SI0001",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Кузня Кеккута",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215SI0001",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Тут знайдеться все необхідне для воїна.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215SI0002",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Ринок Рівенда",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215SI0002",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "У нас є товари на будь-який смак!",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215SI0003",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Вежа Зімраана",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215SI0003",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "У мене багато магії пекельного походження",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215PL0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нейтрали",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215PL0000",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Немає опису раси",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215PL0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Брісал",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215PL0009",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "У молодості цей могутній володар вистояв проти армії пекла і самотужки переміг її, запечатавши браму, з якої вона виходила. Після цього він став правителем свого королівства.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215PL000a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Уаллгарг",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215PL000a",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Відомий за своїх часів як наймогутніший з усіх адептів чорного мистецтва, цей володар був убитий інквізитором Воргелем, який поклав край його царству жаху. Тепер він воскрес як нежить із наміром підкорити кожного смертного своїй волі.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Катал",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Коналл",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN000d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гном",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN0019",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Білий ведмідь",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Імперія: з'являється Кракен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0000",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Дрега Зул \n\"Мілорде! Ми пробудили чудовисько з глибин! Треба тікати!\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захопити Фенгіл",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0002",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Селяни \n\"Ім'я Крат'ду... Воно пробуджує жахливі спогади про біль і страждання!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захопити Рівенд (Імперія)",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0003",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Селяни \n\"Ми вже чули ім'я Крат'ду. Кажуть, що в роки терору, грабуючи село, він змилувався над молодою нареченою...\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0003",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Вона була вродлива й вагітна, тож замість того, щоб убити її, він огорнув її плащем смерті! Але тіло дівчини, відчувши, як ненароджена дитина чинить опір вампірському вторгненню, розірвало зв'язок із землею живих!\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0003",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Дрега Зул \n\"Ця історія! Вона звучить...  Надто знайомо... \"",
+      "SEQ_NUM": 2
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захопити Кеккут",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0004",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Селяни \n\"Ви заплатите за вторгнення в цей Клан! Хай демони, яких ви шукаєте, пожруть вас!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN0028",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Головоріз",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захопити Калаїт",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0005",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Селяни \n\"Клани здеруть з вас шкуру за те, що ви зробили! Жодні пошуки демона не виправдають такого спустошення... Ви за це заплатите!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0006",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Наближення до Рівенда (Імперія)",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0006",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Дрега Зул \n\"Ми наближаємося до міста Рівенд, мілорде. Його добре укріплено, і роками воно чинило опір атакам нежиті. Захопити його буде нелегко, бо Клани не довіряють нам так само, як і самій нежиті.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Наближення Імперії до території нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0007",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Дрега Зул \n\"Це вхід на територію нежиті, мілорде. Будьте обережні! Створіння ночі дуже небезпечні...\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0008",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огляд спостережної вежі (Імперія)",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0008",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Я бачу напис на вежі, але вціліла лише частина тексту... Написано: \n'І коли носферату Крат'ду глянув на ту пані, носферату сказав їй: Будь моєю.'  \nЩо можуть означати ці рядки, мілорде?\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огляд покинутого притулку (Імперія)",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0009",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Дрега Зул \n\"Нещодавно тут знайшов прихисток ведмідь, але все ще відчувається нестерпна присутність смерті, а вздовж задньої стіни лежать черепи. Без сумніву, тут якийсь час переховувався вампір.\nОднак слідів перебування Крат'ду немає, мілорде.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV000a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огляд лабораторії алхіміка (Імперія)",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV000a",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Дрега Зул \n\"Немає доказів, що Крат'ду мав справи з гномами, мілорде... Знайдено лише звичайні магічні знаряддя Кланів.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огляд зруйнованого замку (Імперія) 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV000b",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Крат'ду \n\"Я так довго чекав на тебе, Дрега Зул...  Ми маємо бути разом, розумієш? Наша доля — правити цими землями разом!\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV000c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Повідомлення нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV000c",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Імперія знайшла Крат'ду, Володарю... Ми мусимо схопити його негайно, інакше жалюгідні війська Імперії дадуть йому втекти!\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV000d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Наступний день після здобичі (Імперія)",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV000d",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Сер Гелдвін \n\"Ми знаємо, що ви втратили цінного ватажка! Ми тут, щоб відшкодувати ваші втрати, мілорде.\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV000e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вступ нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV000e",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Володарю! Божевільний носферату Крат'ду втік зі столиці! Він вирушив удень із відданими йому воїнами... Його слуги кажуть, що він пішов на пошуки свого істинного кохання — створіння, яке він породив багато років тому.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV000e",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Багато років тому він спробував обернути смертну матір цього створіння, коли вона носила дитину. Звісно, ненароджена смертна плоть перетворилася на потвору, якою вона є нині...\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV000f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вступ Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV000f",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Дрега Зул \n\"Мілорде, я тренувалася з вами й віддано служила вам уже багато років. Настав час помститися за смерть мого батька...\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV000f",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Його жорстоко вбили багато років тому носферату, який зробив мене тією потворою, якою я є... Я мушу помститися за його смерть! Благаю вас, допоможіть мені знайти цього демона!\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV000f",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Радник \n\"Вона має рацію, мілорде. Нам слід посилити війну проти сил нежиті. Вони скоїли незліченні звірства проти нашого народу, і тепер мають відчути нашу міць!\"",
+      "SEQ_NUM": 2
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0010",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Спостережна вежа (Імперія)",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0010",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Розбійник-зброєносець \n\"Ця вежа закрита для солдатів Імперії!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0011",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Спостережна вежа (нежить)",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0011",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Розбійник-зброєносець \n\"Тривога! До зброї! Атака нежиті!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0012",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Наближення до Рівенда (нежить)",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0012",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Вартові-списники \n\"Бийте на сполох! Наближається нежить! Попередьте магів!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN0036",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Списник Рівенда",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0016",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Прохід Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0016",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Скельний велетень \n\"Це територія Кланів, вам тут не місце... Повертайтеся, або матимете наслідки!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN003a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Розбійник-зброєносець",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0017",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Наближення до Фенгіла (Імперія)",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0017",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Розбійник-зброєносець \n\"Тримайтеся подалі від нашого міста, солдате Імперії! Наш народ живе вільно від вашої тиранії!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0018",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Наближення до Фенгіла (нежить)",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0018",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Розбійник-зброєносець \n\"Навіть не думайте, що люди цього міста дозволять себе перемогти! Готуйтеся до смерті, свині нежиті!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN003c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Списоносець",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0019",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Священна земля відлюдника",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0019",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Відлюдник \n\"Нечистим серцем не ступати на це священне місце спочинку! Воно призначене для обраних воїнів Вотана... Я очищу цю землю від вашої присутності!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV001a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зброєносець атакує нежить",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV001a",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Розбійник-зброєносець \n\"Хай сили світла знищать вас, брудна нежитю!\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN003e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Майстер головорізів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV001b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Попередження про вовка-звіра",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV001b",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Мілорде, місцеві мають забобон про вовка-звіра, що живе в цій місцині\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV001c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Імперія, день 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV001c",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Радник \n\"Наш інформатор серед нежиті повідомив: схоже, нещодавно зник якийсь лорд Крат'ду... Можливо, це той жорстокий м'ясник, якого ми шукаємо!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV001d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Перемога Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN0041",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Розбійник-зброєносець",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV001e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огляд покинутого притулку (нежить)",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV001e",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Крат'ду був тут! Він обклав стіни черепами своїх жертв. Але, схоже, немає жодної вказівки, куди він подався...\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV001f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огляд лабораторії алхіміка (нежить)",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV001f",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Тут нічого немає, Володарю. Лише прості магічні товари гномів.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0020",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огляд зруйнованого замку (нежить) 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0020",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Крат'ду \n\"Не думайте, що ваші архаїчні звичаї тепер вас врятують, воїни нежиті! Я створюю нову, вищу расу разом зі своєю коханою — Дрегою Зул. Я чекаю на неї, і коли вона прийде, ви всі загинете!\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN0044",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Розбійник-зброєносець",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0021",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Повідомлення Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0021",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Сили нежиті знайшли Крат'ду! Вирушаймо в атаку!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0025",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огляд зруйнованого замку (Імперія) 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0025",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Перетворена Дрега Зул \n\"Тепер я розумію, мій Крат'ду... Це наша доля — бути разом.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0025",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Радник \n\"Мілорде! Лихий Крат'ду все це спланував — заманив нас у цю пастку й зачарував Дрегу Зул! Хоч ми й ослаблені, ми мусимо триматися... Ми мусимо вбити Крат'ду, щоб зламати закляття, яке він наклав на неї!\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0025",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Не впадайте у відчай, я викликав підкріплення, мілорде.\"",
+      "SEQ_NUM": 2
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN0049",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Майстер головорізів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0026",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Атака вартових Рівенда 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0026",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Дрега Зул \n\"Тепер, коли ми завдали першого удару, люди, ймовірно, помстяться... Нам варто піти з цієї місцини, якщо ми не готові до війни!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0027",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Атака вартових Рівенда 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0027",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Дрега Зул \n\"Тепер, коли ми завдали першого удару, люди, ймовірно, помстяться... Нам варто піти з цієї місцини, якщо ми не готові до війни!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0028",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захопити Рівенд (нежить)",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0028",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Ці люди знають про діяння Крат'ду... Можливо, він заразив більше невинних, ніж ми гадали! Треба продовжувати наші зусилля.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0029",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захопити Фенгіл (нежить)",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0029",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Володарю, ці селяни нічого не знають про нинішні діяння Крат'ду... Його тут не бачили вже багато років.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN004c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Списоносець",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV002a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нежить програла",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV002a",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Радник\r\"Крат'ду все ще живий, і він ніколи не заспокоїться, доки не помститься за смерть Дреги Зул. Він розтрощить лад серед Орд нежиті, щоб помститися! Тепер ми мусимо зосередитися на власному захисті..\"\r \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV002b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Дрега Зул захоплює Фенгіл",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN004f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV002c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Перемога нежиті 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV002c",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Безумний Крат'ду нарешті мертвий... Нашу священну кров більше не проливатимуть...\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN0050",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV002f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Дрега наближається до Крат'ду",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV002f",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Крат'ду \n\"Я так довго чекав на тебе, Дрега Зул... Ми маємо бути разом... Розумієш? Наша доля — правити цими землями разом!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV002f",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Дрега Зул \n\"Тепер я розумію, мій Крат'ду... це наша доля — бути разом.\"",
+      "SEQ_NUM": 3
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV002f",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Мілорде! Лихий Крат'ду все це спланував — заманив нас у цю пастку й зачарував Дрегу Зул! Хоч ми й ослаблені, ми мусимо триматися... Ми мусимо зламати закляття, яке він наклав на неї!\"",
+      "SEQ_NUM": 5
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0030",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огляд замку вимкнено (нежить)",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0031",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нежить: з'являється Кракен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0031",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Радник \n\"Володарю! Ми пробудили чудовисько з глибин! Треба тікати!\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0032",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Імперія: натяк на Крат'ду",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0032",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Дрега Зул \n\"Цю місцину спустошила якась темна сила, мілорде... Чи не може Крат'ду бути поруч?\"\r \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0033",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нежить: натяк на Крат'ду",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0033",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Радник\r\"Цю місцину спустошили сили нежиті, Володарю... Крат'ду має бути поруч.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN0058",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Відлюдник",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0035",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Імперія: попередження про Кракена",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0035",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Дрега Зул \n\"Зважте на це попередження, мілорде: у цій місцині помічено кракенів. Нам краще повернути назад!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN0059",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гном",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0036",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нежить: попередження про Кракена",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215EV0036",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Радник \n\"Зважте на це попередження, Володарю: у цій місцині помічено кракенів. Нам краще повернути назад!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN005d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гном",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN005f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN0060",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN0061",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський чорний павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN0064",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський чорний павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN0067",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Майстер головорізів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN0069",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Розбійник-зброєносець",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN006d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN006e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN0070",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN0071",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гном",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN0072",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гном",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN0073",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Відлюдник",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN0078",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN007a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Списник Рівенда",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215FT0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто Евгрен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215FT0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Замок Дуальта",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215FT0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Рівенд",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN008b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Розбійник-зброєносець",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215FT0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кеккут",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215FT0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Фенгіл",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215FT0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Калаїт",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN009c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гном",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN00a1",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Скельний велетень",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN00a6",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Дрега Зул",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN00a8",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Емері",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN00af",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215UN00b1",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215TM0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кракен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215TM0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Крат'ду",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215TM0006",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Перетворена Дрега Зул",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215TM0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Сер Гелдвін",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215RU0000",
+      "ID_STRING": "TITLE",
+      "TEXT": "Зруйнований замок",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215RU0001",
+      "ID_STRING": "TITLE",
+      "TEXT": "Спостережна вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215RU0002",
+      "ID_STRING": "TITLE",
+      "TEXT": "Покинутий притулок",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S215SC0000",
+      "ID_OBJECT": "S215RU0003",
+      "ID_STRING": "TITLE",
+      "TEXT": "Лабораторія алхіміка",
+      "SEQ_NUM": 0
+    }
+  ]
+}

@@ -1,0 +1,1027 @@
+{
+  "formatVersion": 1,
+  "rows": [
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229LO0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Територія людей",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229LO0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Прохід 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229LO0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Прохід 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229LO0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Селянська хата",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229LO0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лігво злодіїв",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229LO0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Прохід ящерів 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229LO0006",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Прохід ящерів 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229LO0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Територія ельфів 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229LO0008",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Територія ельфів 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229LO0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Територія ельфів 3",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229LO000a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява головоріза",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229LO000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява вовка",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229LO000c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захист нежиті 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229LO000d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захист нежиті 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229LO000e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захист нежиті 3",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229LO000f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захист Кланів 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229LO0010",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захист Кланів 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229LO0011",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захист Кланів 3",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229SI0001",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Таверна й крамниця зброї",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229SI0001",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Таверна й крамниця зброї Нірберта пропонує найкращий ель і найкращу зброю в окрузі.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229SI0002",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Чарівна крамниця Долини",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229SI0002",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "У мене є різні закляття, яким я можу погодитися навчити тебе...",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229SI0004",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Табір Ґолрона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229SI0004",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Я тренуватиму твоїх воїнів за плату.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229SI0005",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Лісова крамниця злодіїв",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229SI0005",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "\"Кишенькових злодіїв і крадіїв у крамниці стрілятимемо на місці\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229PL0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нейтрали",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229PL0000",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Немає опису раси",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229PL0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кальдерик",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229PL0009",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Найвищий володар серед гномів, він відомий своєю запеклістю в бою та мужністю перед лицем переважаючих сил. Якось він бився сім днів і ночей проти могутнього червоного дракона АРФУРУЗОНА, щоб зрештою перемогти його.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229PL000a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Андраш",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229PL000a",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Відомий за своїх часів як наймогутніший з усіх адептів чорного мистецтва, цей володар був убитий інквізитором Воргелем, який поклав край його царству жаху. Тепер він воскрес як нежить із наміром підкорити кожного смертного своїй волі.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Клодерик",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зітаар",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN0006",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Йонас",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN000c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Фредерік",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN0018",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Шпигун",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN001e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN0021",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кракен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поразка Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поразка нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Клани входять на територію людей",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0002",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Будьте обережні, просуваючись територією людей, мій лорде... вони захищатимуться.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Джек R атакує",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захоплення Точки Свободи 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0004",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Селяни \n\"Кажуть, Стара Церква — притулок вовкулаків і вампірів...\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN0027",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Дезертири",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вимкнути: Стару Церкву пограбовано",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0006",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Засідка злодіїв",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0006",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Грабіжник \n\"Ха-ха! Це засідка! Ви загинете від наших рук!\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN002b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Крнак Сильний",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0008",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Клани: попередження про ящерів 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0008",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Ми входимо на небезпечну територію, мій лорде! Ящіролюди дуже небезпечні... Може, варто повернути назад?\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Клани: попередження про ящерів 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0009",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Ми входимо на небезпечну територію, мій лорде! Ящіролюди — згубні істоти... Може, варто повернути назад?\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV000a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захопити Г'нуфі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV000a",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Болотяни \n\"Чому ви тепер нападаєте на нас? Ми були мирним народом, доки ви не прийшли!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Попередження: прохід 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV000b",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Дракон \n\"Підійди ближче, вшануйте дракона... і дай мені скуштувати твоєї плоті!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV000c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Попередження: прохід 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV000c",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Дракон \n\"Підійди ближче, вшануйте дракона... і дай мені скуштувати твоєї плоті!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV000d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нежить: територія ельфів 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV000d",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Володарю, схоже, попереду ельфійське поселення.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV000e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нежить: територія ельфів 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV000e",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Володарю, схоже, попереду ельфійське поселення.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN0031",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ящір",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV000f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нежить: територія ельфів 3",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV000f",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Володарю, схоже, попереду ельфійське поселення.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0010",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вступ Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0010",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Так, час дозрів, щоб наш народ узяв це королівство... Ми отримали звістку, що сили Мерців ростуть! Їхній новий ватажок, лорд Тейс, можливо, вже загрожує нам. Ми мусимо негайно виступити!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0011",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вступ нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0011",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Мій лорде, ми поставили лорда Тейса на чолі наших армій. Наші плани йшли бездоганно, але є одна перешкода... Перш ніж наше розширення нарешті стане реальністю, ми мусимо послати лорда Тейса знищити сусідніх Кланів. Вони бачать нашу зростаючу силу і скоро нападуть на нас!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0012",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вимкнути: вартового 1 вбито",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN0035",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ящір",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0013",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вимкнути: вартового 2 вбито",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0014",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захоплення Точки Свободи 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0014",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Селяни \n\"Люди ніколи не здадуться! Ми клянемося дати відсіч несправедливості, яку ви на нас звалили!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0015",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Закляття біля проходу 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0016",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Закляття біля проходу 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0017",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява головоріза",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0018",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Увімкнути появу вовка",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0019",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява вовка",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV001a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Клани захищають Бйорна",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV001b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Клани: ельфи 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV001b",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Мій лорде, схоже, попереду ельфійське поселення\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV001c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Клани: ельфи 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV001c",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Володарю, схоже, попереду ельфійське поселення\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN0040",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Селянин",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV001d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Клани: ельфи 3",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV001d",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Володарю, схоже, попереду ельфійське поселення\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV001e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нежить: територія людей",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV001e",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Будьте обережні, просуваючись територією людей, володарю... Вони захищатимуться!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV001f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захист нежиті 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0020",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захист нежиті 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN0044",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Русалка",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0021",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захист нежиті 3",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0022",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захист Кланів 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0023",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захист Кланів 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229EV0024",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захист Кланів 3",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN005a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Головоріз",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN0064",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Головоріз",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN0067",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Головоріз",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN0068",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Головоріз",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN0069",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Майстер головорізів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN0072",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лісовий ельф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN0074",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кентавр-списник",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN0076",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Володар ельфів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN0078",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Радж Ялівець",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN007b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ящір-вартовий",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN007f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Майстер головорізів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229FT0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Океаніди",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229FT0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Трент",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229FT0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Точка Свободи",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229FT0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Г'нуфі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN008e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зброєносець",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN0092",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Селянин",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN0096",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Селянин",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN009a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гном",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN009f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Імперський асасин",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN00a6",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Майстер головорізів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN00a8",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Списоносець",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN00ac",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Списоносець",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN00b5",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Майстер головорізів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN00bc",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лісовий ельф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN00bf",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гном",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN00c2",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN00c4",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ґолрон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN00c5",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Майстер головорізів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN00c8",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN00ca",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN00cd",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN00ce",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN00cf",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зелений дракон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN00d0",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зелений дракон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN00d7",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ящір",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN00dd",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN00e4",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Принц Бйорн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN00e5",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лорд Тейс",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229UN00e7",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Майстер головорізів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229TM0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229TM0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ящір",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229TM0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Головоріз",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229RU0001",
+      "ID_STRING": "TITLE",
+      "TEXT": "Стара церква Свободи",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229RU0002",
+      "ID_STRING": "TITLE",
+      "TEXT": "Вежа Лиг'йнака",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229RU0003",
+      "ID_STRING": "TITLE",
+      "TEXT": "Храм Змія",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S229SC0000",
+      "ID_OBJECT": "S229RU0004",
+      "ID_STRING": "TITLE",
+      "TEXT": "Лігво злодіїв",
+      "SEQ_NUM": 0
+    }
+  ]
+}

@@ -1,0 +1,985 @@
+{
+  "formatVersion": 1,
+  "rows": [
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM0000",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM0001",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вівтар Дорагона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM0002",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Гора",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM0003",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Гора",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM0004",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Гора",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM0005",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Гора",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM0006",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Гора",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM0008",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Гора",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM0009",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Плато",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM000b",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Плато",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM000c",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Гора",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM0014",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Обвал",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM0015",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Плато",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM0016",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM0017",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM0018",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM0019",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM001a",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM001c",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM001d",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM001e",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM001f",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM0020",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM0021",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM0022",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійський дім",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM0023",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM0024",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM0026",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет на палі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214MM0027",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет на палі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214SI0000",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Табір Золліана",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214SI0000",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Заходьте, я зроблю гідних воїнів із ваших кволих солдатів.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214SI0001",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Табір Уннена",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214SI0001",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Заходьте, я зроблю гідних воїнів із ваших кволих солдатів.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214SI0002",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Крамниця зіль Ебгона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214SI0002",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Усе, що я маю, продається.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214PL0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нейтрали",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214PL0000",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Немає опису раси",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214PL0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Альдерик",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214PL0001",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Найвищий володар серед гномів, він відомий своєю запеклістю в бою та мужністю перед лицем переважаючих сил. Якось він бився сім днів і ночей проти могутнього червоного дракона АРФУРУЗОНА, щоб зрештою перемогти його.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214PL0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Торн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214PL0002",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ветеран боротьби за повернення слави ельфів; ніхто не входить до лісу без його відома.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Сігульф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Торн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN000e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Темний ельф-примара",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN0010",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ервілль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN0013",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Йона'ат",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN0018",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кера'аніл",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN0022",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Тісл",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Темний_ельф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0000",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Темний ельф \n\"Для ще одного знайдеться місце! Приєднуйся до нас! Поки ти намагаєшся завербувати нас до Ельфійського Альянсу, ми наказуємо тобі приєднатися до нас! Ніхто не встоїть перед силою Дракона. Схаменися, інакше станеш жертвою в ім'я Дорагона!\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0000",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Ти помиляєшся! Ми прийшли не вербувати й не вмовляти таких, як ви, приєднатися до Ельфійського Альянсу! Мене послали знищити ваших садистських послідовників! Час розмов минув!\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зцілення ельфів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0001",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ельф-оракул \n\"Мій володарю, цей ставок зцілить наших слабких! Користуймося ним мудро, бо ми у ворожому краї!\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN0024",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Віндор, дракон Південного моря",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зцілення ельфів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN0025",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гелтмор, дракон королівства ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ельфійський дракон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0004",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"На статуї дивні письмена! Я можу зрозуміти лише частину тексту. Щось про те, що той, хто дійде до цього вівтаря, змусить гори впасти! А з-під уламків з'явиться дракон. Справді дивні письмена!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зцілення кланів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0005",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Король гномів \n\"Сьогодні Вотан усміхається. Погляньте на цей скелет. Тут поховано великого героя Гірських Кланів. Магія, що тече звідси, зцілить наших поранених. Користуйтеся цим джерелом добре — битва лише починається.\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0006",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нескінченне зцілення кланів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Клани_ельф Дорагон ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0007",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Нарешті ми знайшли серце культу Дорагона. Ця споруда дасть нам те, що потрібно для перемоги. Тут написано, що гори впадуть і з'явиться великий звір, який служитиме тому, хто його розбудив!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0008",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Попередження Кланів про темних ельфів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0008",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Темний ельф-жнець \n\"Готуйся стати гідною жертвою пам'яті Дорагона! Гірські Клани стануть нам у пригоді лише як жертва! Готуйся зустріти Дорагона!\" \n \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Атака ельфів культу ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0009",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Культист Дорагона \n\"Принесімо загарбників у жертву силі Дорагона!\" \n",
+      "SEQ_NUM": 2
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Атаку ельфів культу увімкнено ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV000c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Прокляття Вовчого лігва ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV000c",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Чудово! Схоже, на це місце накладено прокляття. Кожен, хто пограбує ці руїни, випустить у світ злого духа! Ми маємо бути готові до всього, що з'явиться. Цей край повний дивних таємниць. Хай Вотан захистить нас!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV000d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Духи-вовки Вовчого лігва ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV000f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Перемога ельфів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0010",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Перемога_кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0011",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява вовків ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0012",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Повідомлення про прокляття Дорагона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0012",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ельф-оракул культу Дорагона \n\"Ваша присутність у нашому краї розгнівала нас! В пам'ять про Дорагона ми принесемо в жертву кожного з ваших людей! Слава силі Дорагона!\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0014",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Прокляття Дорагона ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0015",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Прокляття Дорагона увімкнено ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0016",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ельфи, день перший ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0016",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Мисливець  \n\"Ми маємо бути напоготові. Цей край досі дикий і забобонний. Треба стерегтися вовків.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0017",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Клани, день 1 ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0017",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ветеран \n\"Сили Гірських Кланів підкорять цей край. Я чую вовчий виття! Ці дикі тварюки можуть напасти будь-якої миті — будьте насторожі!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0018",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Повідомлення ельфів про місто Дорагона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0018",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Збирайтеся! Ельфійський Альянс мусить перемогти цей культ! Я знайшов серед попелу згадку про монумент, присвячений Дорагону. Ми маємо знайти цей монумент — можливо, це єдиний спосіб здолати культ!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0019",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Замок культу Дорагона Клани",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV0019",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Це місто впало до нас легко! У поразці мешканці говорять про монумент Дорагона! Це джерело сили культу. Ми маємо знайти це місце й забрати силу собі. Слава Вотану!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN003c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лісовий ельф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV001a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто Дорагона Клани ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV001a",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Це місто впало, і ми ближче до остаточної перемоги!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN003d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лісовий ельф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV001b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Культ Дорагона ельфи ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV001b",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Битва триває! Скоро ми підкоримо весь край!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN003e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лісовий ельф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV001c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Замок Архонта ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV001c",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Тепер ми володіємо великим містом! Ми не можемо дозволити собі втратити його! Культ і далі збирається, і ми мусимо продовжувати боротьбу!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN003f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лісовий ельф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV001d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Замок Вартового ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214EV001d",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Чудово! Скоро ми підкоримо цей край! Але мусимо лишатися обережними. Вовки та культ Дорагона все ще десь у темряві!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN0042",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Темний ельф-жнець",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN0044",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN0045",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN0046",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN0047",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN0049",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Сіллен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN004b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Сіллен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN004e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Торн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN0050",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лімінделл",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN0054",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Еборен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN0055",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Торн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN005a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Торн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN005b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Еллос",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN0062",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Сіллен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN0064",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ровінн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214UN0066",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лісовий ельф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214FT0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Отцвалль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214FT0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Форт Керн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214FT0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Замок Архонта ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214FT0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Замок Вартового",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214FT0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто Дорагона ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214FT0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Замок культу Дорагона ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214TM0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Дух-вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214TM0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214TM0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Береґрас",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214TM0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Прокляття Дорагона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214RU0000",
+      "ID_STRING": "TITLE",
+      "TEXT": "Ліс фей ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214RU0001",
+      "ID_STRING": "TITLE",
+      "TEXT": "Вежа оракула ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214RU0002",
+      "ID_STRING": "TITLE",
+      "TEXT": "Гріффен Кассель",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214RU0003",
+      "ID_STRING": "TITLE",
+      "TEXT": "Руїни Дорагона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214RU0004",
+      "ID_STRING": "TITLE",
+      "TEXT": "Лісові контрабандисти ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214RU0005",
+      "ID_STRING": "TITLE",
+      "TEXT": "Вовче лігво ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214SR000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ельф культу Дорагона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214LO0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Повідомлення Ельфійського дракона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214LO0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ельф_Дракон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214LO0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Дракон_горців",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214LO0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Попередження_Темного_ельфа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214LO0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зцілення_ельфів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214LO0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зцілення кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214LO0006",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Клани_Темний_ельф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214LO0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява вовків 1 ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S214SC0000",
+      "ID_OBJECT": "S214LO0008",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява вовків 2 ",
+      "SEQ_NUM": 0
+    }
+  ]
+}

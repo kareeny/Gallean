@@ -1,0 +1,2028 @@
+{
+  "formatVersion": 1,
+  "rows": [
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кловіс",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Трудульф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Баалу",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Хуун'ре",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN000e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Теодеміс",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Печатку нежиті заблоковано",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0000",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ця брама затуляє шлях до земель Орд Нежиті й залишатиметься зачиненою, доки не буде зламано належну печать.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Печатку Кланів заблоковано",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0001",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ця брама веде до священних земель Кланів і залишатиметься зачиненою, доки не буде зламано належну печать.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Печатку Проклятих заблоковано",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0002",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Доки не буде зламано належну печать, ця брама, що веде до Проклятих, залишатиметься для тебе зачиненою.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Печатку Імперії заблоковано",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0003",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ця брама веде до земель Імперії, і увійти крізь неї можна лише зламавши належну печать.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Відкрити браму Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0005",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Браму до земель Кланів відкрито!",
+      "SEQ_NUM": 5
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0006",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Відкрити браму Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0006",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Браму до Імперії тепер відкрито!",
+      "SEQ_NUM": 5
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Відкрити браму Проклятих",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0007",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Шлях до земель Легіонів тепер вільний!",
+      "SEQ_NUM": 3
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0008",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Відкрити браму Нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0008",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Браму до землі мертвих тепер відкрито.",
+      "SEQ_NUM": 5
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Помста Іміра",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0009",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Клянуся Вотаном, ти тут не пройдеш. Ти не гідний іти далі цим перевалом.",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN002d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Федра",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гнів Божий",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV000b",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Як перше випробування ти маєш пройти мене. Лише тоді тобі відкриється шлях до спасіння.",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV000c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гниль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV000c",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Цей шлях зачинений для тебе, доки ти не доведеш себе в бою зі мною.",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV000d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Сінестра",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV000d",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ось що чекає на тебе, якщо наважишся йти далі.",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0010",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик бісів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0012",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик титанів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN0036",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Амот",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0014",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик бісів вимкнено",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0015",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик титанів вимкнено",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0016",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик білих ведмедів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0018",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик білих ведмедів вимкнено",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0019",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик павуків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN003e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Аурангзеб",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV001b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик павуків вимкнено",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV001c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик червоних павуків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV001d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик червоних павуків вимкнено",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV001e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик великого біса",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV001f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик великих бісів вимкнено",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0020",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик самотнього титана",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0021",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик самотніх титанів вимкнено",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0022",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик самотнього білого ведмедя",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0023",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик самотніх ведмедів вимкнено",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0025",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик скелетів-чемпіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0025",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "А тепер подивимося, як ти впораєшся з моїми посіпаками!",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0026",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик скелетів-чемпіонів вимкнено",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0027",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик первісного велетня",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0027",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "І що ти тепер зробиш проти моїх дорогоцінних велетнів?",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0028",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик первісних велетнів вимкнено",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0029",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик ангела",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0029",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Всевишній Отець тепер посилає своїх Ангелів, щоб далі випробувати твої здібності.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV002b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик ангелів вимкнено",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV002c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик кам'яного велетня",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV002c",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Клянуся Вотаном, тепер ти битимешся!",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV002d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик кам'яного велетня вимкнено",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV002e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Повідомлення про печать: Клани",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV002e",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Артефакт, потрібний, щоб зламати печать, можна знайти у вежі неподалік звідси. Спершу ти мусиш відшукати його й знищити охоронців.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV002f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Повідомлення про печать: Імперія",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV002f",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Є предмет, який тобі знадобиться, щоб зламати печать. Щоб здобути його, ти мусиш знищити його охоронців у стародавньому Оденсе.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0030",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Повідомлення про печать: Прокляті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0030",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Далі на твоєму шляху є покинутий храм. Саме в його стінах ти знайдеш священний предмет, потрібний, щоб зламати печать.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0031",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Повідомлення про печать: Нежить",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0031",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Саме в Садах Мортиса ти знайдеш предмет, що дозволить зламати печать. Спершу треба перемогти тамтешніх охоронців, щоб здобути його.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0032",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик перевертнів 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0033",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик перевертнів 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0034",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик перевертнів вимкнено",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0036",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Браму Кланів увімкнено",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0038",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Браму Імперії увімкнено",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0039",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Браму Проклятих увімкнено",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV003a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Браму Нежиті увімкнено",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV003b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Повідомлення: артефакт до брами Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV003b",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Тепер, коли артефакт у тебе, принеси його до брами, за охоронцями. Тоді печать буде зламано, і тобі дозволять продовжити свій шлях.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV003c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Повідомлення: артефакт до брами Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV003c",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Тепер іди за велетня-охоронця з Оком. Це зламає печать і відкриє браму, що веде до земель далі.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV003d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Повідомлення: артефакт до брами Нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV003d",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Чудово зроблено! Тепер віднеси цей кинджал до брами, за охоронцем. Це зламає печать і відкриє прохід.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV003e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Повідомлення: артефакт до брами Проклятих",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV003e",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Тепер, коли ти пройшов цей етап, принеси фіал до брами. Спершу тобі доведеться пройти охоронця, і коли ти впораєшся, печать буде остаточно зламано.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN0062",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лісовий ельф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0040",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Фінальне завдання Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0040",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Щоб перемогти в цьому змаганні, ти мусиш захопити Замок Ґорґон. Це дасть тобі доступ до наших ворогів.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0042",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Фінальне завдання Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0042",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Далі є замок. Ти мусиш захопити його, щоб отримати доступ до наших ворогів.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0043",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Фінальне завдання Нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0043",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "На сході лежить Замок Ґорґон. Ти мусиш захопити його, щоб отримати дозвіл увійти на землі наших ворогів.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0044",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Фінальне завдання Проклятих",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0044",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "У цій частині земель є замок, який ти мусиш захопити. Це відкриє шлях до наших ворогів.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0045",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Предмети Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0045",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ти справді чемпіон Імперії! Всевишній Отець благословляє тебе, а твої вороги осоромлені перед своїми богами!",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0046",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поразка Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0046",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Всевишній Отець соромиться цієї поразки! Доручити тобі це завдання було тяжкою помилкою.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0047",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поразка Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0047",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Як ти посмів програти це змагання! Ти змусив Клани втратити обличчя перед ворогами! Вотан ніколи тобі цього не пробачить.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0048",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поразка Нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0048",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Мортіс приготувала для тебе вічну могилу! Від її гніву не буде порятунку. Ганьбу, яку ти приніс Ордам, неможливо пробачити.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV004a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поразка Проклятих",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV004a",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "За це ти страждатимеш у вічному полум'ї! Як ти посмів дозволити цим нікчемним істотам так образити Легіони!",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV004c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Відкрити все",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV004d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вимкнути заблоковані повідомлення",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV004e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Змінити накази",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV004f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Повідомлення всім",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV004f",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Тепер усі брами відкрито. Час довести свою вартість і здобути всі чотири дорогоцінні артефакти в ім'я свого бога! Деякі можуть бути у твоїх ворогів, а інші ще можна знайти в лігвах.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV004f",
+      "ID_STRING": "OBJECT_TXT",
+      "TEXT": "Тепер ви мусите вирвати чотири предмети з рук ворогів або з їхніх початкових місць, якщо вони все ще там. Ці предмети: Око Дораґона, Кинджал Душі, Кров Утера та Священний Артефакт.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0050",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Предмети Кланам",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0050",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Арррг! Яка чудова робота! Вотан приготував для тебе бенкет, і всі Клани радітимуть та святкуватимуть цілий рік!",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0051",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Предмети Ордам",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0051",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Мортіс задоволена тобою! Ти відіграватимеш надзвичайно важливу роль у майбутніх планах Орд. Тепер інші боги будуть змушені визнати нашу перевагу.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0052",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Предмети Легіонам",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0052",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ти добре впорався! Ти — справжній чемпіон, якого потребували Легіони, щоб їх представити! Тепер ми сміятимемося з ганьби наших ворогів! Ха-ха-ха-ха-хааа!",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0053",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик вампірів 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0054",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик вампірів 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0055",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик вампірів вимкнено",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0056",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик кістяків Імперії 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0057",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик кістяків Імперії 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0058",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик кістяків Імперії вимкнено",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0059",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик кістяків Нежиті 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV005a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик кістяків Нежиті 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN007d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ящір",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV005b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Виклик кістяків Нежиті вимкнено",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV005c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вимкнути Сінестру",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV005d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вимкнути Іміра",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN0081",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ящір",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV005e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вимкнути Гнів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV005f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вимкнути Гниль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0061",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Додати червоного дракона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0062",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Додати білого дракона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0063",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Додати чорного дракона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0064",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Додати синього дракона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0065",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Перший білий дракон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0066",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Перший чорний дракон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249FT0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Трент",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0067",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Перший червоний дракон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249FT0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Прімера",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0068",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Перший синій дракон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249FT0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кеношанн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0069",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Увімкнути драконів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN008c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249FT0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Золік-Сіті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV006a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Дракони повертають замок",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN008d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Дикий велетень",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV006b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Перше повідомлення Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV006b",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Я буду твоїм провідником у цьому завданні, яке Всевишній Отець тобі доручив. Вкрай важливо, щоб ти повністю усвідомив важливість цього змагання. Честь Імперії буде в твоїх руках.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV006b",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Твоїм першим завданням буде здолати вартового перевалу на сході. Вона прикликатиме сили, щоб нападати на тебе, доки ти не зустрінешся з нею і не переможеш її. Не гай надто багато часу — наші вороги вже рушили.",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV006c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Перше повідомлення Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV006c",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Я проведу тебе через це завдання. Вотан справді дуже тобі довіряє, тож не підведи його! Честь Кланів залежатиме від результату цього змагання.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV006c",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Спершу ти мусиш перемогти вартового східного перевалу. Доки це не зроблено, він прикликатиме сили, щоб нападати на тебе. Коли впораєшся, тобі скажуть, що чекає попереду.",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV006d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Перше повідомлення Орд",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV006d",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Мене послано, щоб провести тебе через це завдання. Знай: Мортіс не потерпить твоєї невдачі в цій важливій подорожі.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV006d",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Спершу тобі доведеться знайти й знищити вартового, що перегороджує західний перевал. Доки цього не зроблено, вона слатиме проти тебе війська.",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249FT0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Замок Ґорґон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV006e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Перше повідомлення Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV006e",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Я проведу тебе в цьому важливому завданні. Перевага Легіонів тепер у твоїх руках.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV006e",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Спершу розберися з вартовим перевалу на заході. Доки це не зроблено, вона слатиме своїх посіпак, щоб випробувати твої здібності. Не підведи нас!",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV006f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гнів Божий 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0070",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гнів демона 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0071",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Помста Іміра 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249EV0072",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гниль 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN009a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Володар ельфів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN009c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кентавр-списник",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN009d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кентавр-списник",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN00a9",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Товстий біс",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN00b2",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Титан",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN00b6",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Білий ведмідь",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN00b9",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський чорний павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN00c5",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN00c6",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN012c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Оніксова горгулья",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN0132",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Скельний велетень",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN0138",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Елементаль Повітря",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN0139",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN013c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN0143",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Білий ведмідь",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN0145",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Білий ведмідь",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN0152",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Хранитель замка",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN0154",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вождь варварів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN0155",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вождь варварів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249TM0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Товстий біс",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249TM0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Титан",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249TM0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Білий ведмідь",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249TM0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський чорний павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249TM0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Великий біс",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249TM0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Самотній титан",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249TM0006",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський червоний павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249TM0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Самотній білий ведмідь",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249TM0008",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон-скелет",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249TM0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Дикий велетень",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249TM000a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ангел",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249TM000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Скельний велетень",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249TM000c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кістяний лорд",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249UN0165",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Безоднійний диявол",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249TM000d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кістяний лорд",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249TM000e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вампір",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249TM000f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовкулака",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249TM0010",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Червоний дракон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249TM0011",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чорний дракон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249TM0012",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Білий дракон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249TM0013",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Синій дракон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249RU0000",
+      "ID_STRING": "TITLE",
+      "TEXT": "Кам'яна вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249RU0001",
+      "ID_STRING": "TITLE",
+      "TEXT": "Оденсе",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249RU0002",
+      "ID_STRING": "TITLE",
+      "TEXT": "Сади Мортиса",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249RU0003",
+      "ID_STRING": "TITLE",
+      "TEXT": "Покинутий храм",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249SR000d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вартові печаті Нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249SR000e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Хранителі Всевишнього Отця",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249SR000f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Породження диявола",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249SR0010",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гордість Вотана",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вартові01",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вартові02",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вартові03",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вартові04",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Печать01A",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO0006",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Печать01B",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Печать02A",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO0008",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Печать02B",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Печать03A",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO000a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Печать03B",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Печать04A",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO000c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Печать04B",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO000d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Печать03C",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO000e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Печать01C",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO000f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Печать04C",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO0010",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Печать02C",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO0011",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Помста Іміра",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO0012",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гнів Божий",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO0013",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гниль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO0014",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Сінестра",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO0015",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захисники Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO0016",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захисники Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO0017",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захисники Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO0018",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захисники Нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO0019",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захисники міста",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO001a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Павуки",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO001b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ведмеді",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO001c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Титани",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO001d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Біси",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO001e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Брама Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO0020",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Брама Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO0021",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Брама Проклятих",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249LO0022",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Брама Нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM0006",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Плато",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM0007",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Плато",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM0009",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Плато",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM000a",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Урвище",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM000b",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Плато",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM000c",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Урвище",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM0013",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM001e",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Дім Гірських Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM0021",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Поселення Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM0023",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Дім Гірських Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM0025",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Поселення Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM0026",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Поселення Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM0027",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Поселення Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM0028",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Поселення Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM0029",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Поселення Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM002a",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Поселення Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM002b",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Поселення Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM002c",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Поселення Нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM002d",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Поселення Нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM002e",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Поселення Нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM002f",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Поселення Нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM0037",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Обеліск",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM004a",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Обеліск",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM004b",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Лід",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM004d",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Лід",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM004e",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Лід",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM004f",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Статуя Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM005d",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет на палі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM005e",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет на палі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM005f",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет на палі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM0060",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет на палі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM0065",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Фонтан",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM0066",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM0067",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Статуя Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM0068",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Статуя Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249MM0069",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Статуя Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249PL0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нейтрали",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249PL0000",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Немає опису раси",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249PL0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Конрад",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249PL0001",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "У молодості цей могутній володар вистояв проти армії пекла і самотужки переміг її, запечатавши браму, з якої вона виходила. Після цього він став правителем свого королівства.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249PL0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Бертин",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249PL0002",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Найвищий володар серед гномів, він відомий своєю запеклістю в бою та мужністю перед лицем переважаючих сил. Якось він бився сім днів і ночей проти могутнього червоного дракона АРФУРУЗОНА, щоб зрештою перемогти його.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249PL0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гууксера",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249PL0003",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Кожна дитина тремтить, почувши це найганебніше ім'я. Ця володарка пекла відома своєю жагою крові. Кажуть, одного разу вона з'їла тисячу рабів на бенкеті, який Бетрезен влаштував на честь перемоги над королівством світла.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249PL0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гангрен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S249SC0000",
+      "ID_OBJECT": "S249PL0004",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Відомий за своїх часів як наймогутніший з усіх адептів чорного мистецтва, цей володар був убитий інквізитором Воргелем, який поклав край його царству жаху. Тепер він воскрес як нежить із наміром підкорити кожного смертного своїй волі.",
+      "SEQ_NUM": 0
+    }
+  ]
+}

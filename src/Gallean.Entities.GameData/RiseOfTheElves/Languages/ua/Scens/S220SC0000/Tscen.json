@@ -1,0 +1,3715 @@
+{
+  "formatVersion": 1,
+  "rows": [
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SR000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Фантазмали",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SR000c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Террани",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SR000f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гірські Клани",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220TM0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кур Лар",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220TM0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Бітрос",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220TM0008",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Звір Філгімн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220TM0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ящір Град",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220TM000a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Філгімн Поллукс",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220TM0011",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Абрааль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220TM0012",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гюнтер",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220TM0013",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Аліза",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220TM0014",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ауран",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220TM0015",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ортилус",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220TM0016",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лантфрід",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220TM0017",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Філгімн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220TM001b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Хранитель знань Ерагік",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220TM001d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гном",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Заоріш",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Хаграель",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220PL0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нейтрали",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220PL0000",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Немає опису раси",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0018",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кентавр-списник",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN001e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гном",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220PL0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гунра",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220PL0009",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Кожна дитина тремтить, почувши це найганебніше ім'я. Цей володар пекла відомий своєю кровожерливістю. Кажуть, що він якось з'їв 1000 рабів на бенкеті, влаштованому Бетрезеном на честь перемоги над королівством світла.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220PL000a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гонір'я",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220PL000a",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Відомий за своїх часів як наймогутніший з усіх адептів чорного мистецтва, цей володар був убитий інквізитором Воргелем, який поклав край його царству жаху. Тепер він воскрес як нежить із наміром підкорити кожного смертного своїй волі.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220PL000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лотар",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220PL000b",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "У молодості цей могутній володар вистояв проти армії пекла і самотужки переміг її, запечатавши браму, з якої вона виходила. Після цього він став правителем свого королівства.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0022",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Головоріз",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN002b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гном",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0057",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гоблін",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN005a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гоблін",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN005d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гоблін",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN00a6",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кентавр-списник",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN00b4",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кентавр-списник",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN00c2",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Майстер головорізів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN00d1",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Селянин",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN00d5",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN00d9",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Головоріз",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN00e5",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0106",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зброєносець",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0155",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гном",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0160",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN017f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Головоріз",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0186",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лісовий ельф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0188",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN018b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кракен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0196",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0199",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN01ab",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Магнерик",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN01c7",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Годфруа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN01e3",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Марілейф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN01e7",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Марілейф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN01ed",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чарульф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN01f5",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кентавр-списник",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN01fa",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Списоносець",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN01fe",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Титан",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN020e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Імперський асасин",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0221",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський чорний павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0223",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Титан",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0229",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Головоріз",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN022b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лісовий ельф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN022d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Імперський асасин",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0231",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Титан",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0235",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захисник віри",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0242",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Фулрад",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0246",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Марілейф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN024f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Білий ведмідь",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0252",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Головоріз",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0253",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Головоріз",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0254",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Майстер головорізів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN025d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Головоріз",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN025e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Головоріз",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN025f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Головоріз",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN026a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Майстер головорізів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0272",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кентавр-списник",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Легіони: перетворення 20%",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0000",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ортилус \n\"Нарешті закляття зламано, і я вільна! Гірські Клани заплатять за те, що зробили зі мною.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Імперія: перетворення 20%",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0002",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Аліза \n\"Мене звільнено з глибин землі. Негідники, що посміли ув'язнити мене, пізнають відплату.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нежить: перетворення 20%",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0004",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ауран \n\"Смерть оточить тих, хто хотів мене знищити. Смерть забере моїх ворогів. Бо я знову вільний.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Перетворення 20%",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0005",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Бітрос \n\"Я звільнився з крижаної землі. Тепер настає ера Градового Каменя.\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0006",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Імперія: перетворення 30%",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0006",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Гунтер \n\"Боги! Минуло стільки часу відтоді, як я востаннє дихав вільним повітрям. Тепер помста за мною!\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Легіони: перетворення 30%",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0007",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Абрааль \n\"Ця крижана земля розтане під моїм вогняним гнівом. Я відчуваю, що інші вже знають про моє зникнення...\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN027b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кентавр-списник",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0008",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нежить: перетворення 30%",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0008",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Кур Лар \n\"Мортіссс... я повернувссся ссслужити. Землю треба знищити, щоб ми дісссталися до Градового Каменя.\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Перетворення 35%",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0009",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Лантфрід \n\"Ера Градового Каменя вже близько! Я, Лантфрід, найвидатніший Хранитель знань усіх часів, перетворю цей край на смертний образ Вотана.\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN027e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кентавр-списник",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява ельфійського дракона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV000b",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Маг \n\"Наша присутність тут розлютила ельфів. Існує легендарна секта драконів, відома як Філгімн, що захищає ельфів у скрутні часи; нам слід стерегтися їх.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV000f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Знищити Ерагіка",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV000f",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Вартовий горна \n\"Кам'яне Кільце лишиться в моїй Вежі. Немає сили, що завадить ері Градового Каменя!\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0011",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Перемога Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0012",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Перемога Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0013",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Перемога нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0014",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Імперія: історія Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0014",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Слідопит \n\"З нашим приходом гноми кличуть підкріплення.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0015",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нежить: історія Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0015",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Носферату \n\"Незабаром цей край заполонять гноми, сп'янілі від війни.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0016",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Легіони: історія Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0016",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Баронеса \n\"Перемога буде за нами; гноми — дурні, якщо кидають нам виклик.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0017",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "День 3: увімкнути гномів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0018",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Історія Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV001a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вступ Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV001a",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Маг \n\"Єдиний спосіб дістатися до руїн Градового Каменя — очистити землі. Зрештою гори розсиплються, відкривши шлях до руїн Градового Каменя.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV001b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вступ Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV001b",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ашкаель \n\"Шлях до руїн Градового Каменя завалено каменем. Коли земля стане надто оскверненою, щоб його втримувати, камінь зникне.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV001c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вступ нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV001c",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ашган \n\"Руїни Градового Каменя захищені гірссським каменем. Єдиний ссспосссіб прибрати цей магічний камінь — осквернити землі навколо. Якщо осквернимо доссстатньо землі, гірссський камінь неодмінно розсссиплеться.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV001d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Імперія, день 7",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV001d",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Мізраель \n\"Аліза — найвидатніший Архангел, що служив Імперії. Роки героїзму здобули їй багатьох послідовників. Ця ворожа земля тримає її в полоні. Можливо, якщо ми захопимо й очистимо ці землі, Алізу буде звільнено, щоб допомогти нам у поході.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0291",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захисник віри",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV001f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Легіони, день 7",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV001f",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ашкаель \n\"Баронеса Ортилус добре нам послужить. Ортилус пережила Великі війни й здобула багатьох послідовників. Можливо, якщо ми осквернимо достатньо землі, Ортилус приєднається до нашої справи.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0020",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нежить, день 7",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0020",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ашган \n\"Ауран — наймогутніша Баньші, яку колись знали Орди нежиті. Ауран у пастці під землею. Можливо, якщо осквернимо землю, вона повернетьссся до нассс..\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0021",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Імперія: перетворення 35%",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0021",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Мізраель \n\"Я дізнався, що один із найвидатніших воїнів Імперії у пастці під землею. Можливо, ми зможемо звільнити його, коли земля очиститься.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI0000",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Крамниця Фуррена",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI0000",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Думаю, я можу вам чимось допомогти.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0022",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Легіони: перетворення 20%",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0022",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ашкаель \n\"Ми мусимо звільнити одного з наших найзапекліших воїнів, який у пастці під землею. Ми маємо й далі оскверняти землю.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI0001",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Крамниця Зелара",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI0001",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Думаю, я можу вам чимось допомогти.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0296",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Білий маг",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0023",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нежить: перетворення 20%",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0023",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ашган \n\"Загадкова істота нежиті в пастці під землею. Якщо й далі завойовуватимемо й осквернятимемо, можливо, ми повернемо цю істоту на поверхню.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI0002",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Крамниця Кілгена",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI0002",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Мій товар може допомогти вам у вашому квесті.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0024",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Перетворення 25%",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0024",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Лісовий ельф \n\"Різанина в цьому краї триває вже надто довго!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI0003",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Увійти до Дивного",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI0003",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "У мене є кілька потужних нових заклять, які можуть тебе зацікавити.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0025",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Перетворення 22%",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0025",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Гном \n\"Градовий Камінь уже близько, і ніхто не доживе до його кінця!\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI0004",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Тайм",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI0004",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Мій великий вибір заклять гарантує дещо для кожного!",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI0006",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Табір огрів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI0006",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Моїх тупоголових огрів навчили служити вам.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0028",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Знищити Звіра",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0028",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Кентавр-лансер \n\"За ваші численні злочини проти краю та ельфів дракони повстали в гніві, щоб знищити всіх чужинців.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI0007",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Табір Золтара",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI0007",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Золтар тренуватиме твоїх людей протистояти найзапеклішим істотам.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI0008",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Табір Ебгона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI0008",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Я навчу твоїх воїнів за плату.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV002a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захопити Дранлан",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV002a",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ельфійський володар \n\"Після вашої великої перемоги над нами в мене немає вибору, окрім як віддати вам Корону Мйольніра. Корона винагородить свого власника смертю.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI000a",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Крамниця Ебхона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI000a",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Мій товар — найкращий у цьому краї.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN029f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Імперський асасин",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI000b",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Табір Лаггена",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI000b",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Волю мого троля зламано. Він служитиме вашій волі.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV002d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захопити Гішану",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV002d",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Гном \n\"У мене немає вибору, окрім як здати наше місто. Ви маєте знати, що ми, гноми, тут не самі. Ми лише один із Гірських Кланів, і в цей край увійдуть інші.\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI000c",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Найманці Філгімна",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI000c",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "У мене в розпорядженні багато Звірів Філгімна",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI000d",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Хатина Квіксілвера",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220SI000d",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Швидкість? Хочеш швидкості? Я дам тобі швидкість!",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0030",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захопити Траторію",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0030",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Зброєносець \n\"Давним-давно Гірські Клани увійшли в цей регіон, забрали його ресурси й пішли. Коли вони зникли, нова група гномів увійшла в край, називаючи себе Гірськими Кланами. Ці гноми були зловісними.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0031",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захопити Вінусо",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0031",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Лучник \n\"Я не знаю про Градовий Камінь чи цю 'церемонію' більше, ніж ви.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN02a5",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чарівник",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0032",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захопити Асмару",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0032",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Лісовий ельф \n\"Смерть гномам і їхнім союзникам! Напавши на це місто, ви показали, що підтримуєте Клани. Знайте: за ваші дії доведеться заплатити.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0033",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захопити Телос",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0033",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ельф-слідопит \n\"Гноми в цьому краї стверджують, що вони — Гірські Клани. Запевняю, це не так. Я відчуваю, що вони намагаються встановити зв'язок із підземним світом.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0034",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захопити Овмос",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0034",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Селянин \n\"Помилуйте...\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0035",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захопити Північний Гаман, Асмару, Овмос",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0036",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Грабіж Ангівівару",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0036",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Гном \n\"Гноми покинули мене за мою вірність Вотану. Це не гноми Гірських Кланів. Цих гномів вигнали еони тому за їхні провини проти побратимів. Мої побратими-гноми лишили мене в Ангівіварі помирати!\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0037",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Перетворення 40%",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN02ab",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Титан",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0038",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Легіони захоплюють Північний Гаман",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0038",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Культист \n\"Володарю, кажуть, що володіння Північним Гаманом, Асмарою та Овмосом відкриє шлях до Градового Каменя.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0039",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Імперія захоплює Північний Гаман",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0039",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Зброєносець \n\"Мій лорде, сувої тут стверджують: той, хто володіє Північним Гаманом, Асмарою й Овмосом, побачить шлях до Градового Каменя.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV003a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нежить захоплює Північний Гаман",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV003a",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Баньші \n\"Володарю, легенда каже, що контроль над Північним Гаманом, Асмарою й Овмосом відкриє нам шлях до Градового Каменя.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV003b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Легіони: перетворення 40%",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV003b",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Інкуб \n\"Володарю! Нам вдалося перетворити землі! Браму до Градового Каменя відкрито! Ми маємо поспішити туди, перш ніж інші дізнаються про наше відкриття!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV003c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Імперія: перетворення 40%",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV003c",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Чарівник \n\"Мілорде! Нам вдалося перетворити землі! Браму до Градового Каменя відкрито, і ми маємо поспішити туди, перш ніж інші дізнаються про наше відкриття!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV003d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нежить: перетворення 40%",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV003d",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Некромант \n\"Володарю! Нам вдалося перетворити землі! Браму до Градового Каменя відкрито, і ми маємо поспішити туди, перш ніж інші дізнаються про наше відкриття!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN02b1",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV003e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нежить грабує Градовий Камінь",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV003e",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Некромант \n\"Ми близькі до завершення нашого походу, володарю! Тепер лишилося лише доставити Кам'яне Кільце до Саторії, щоб оголосити ці землі нашими!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN02b2",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV003f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Легіони грабують Градовий Камінь",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV003f",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Інкуб \n\"Ми близькі до завершення нашого походу, володарю! Тепер лишилося лише доставити Кам'яне Кільце до Фелґора й оголосити ці землі нашими!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN02b3",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0040",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Імперія грабує Градовий Камінь",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220EV0040",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Чарівник \n\"Ми близькі до завершення нашого походу, мілорде! Тепер лишилося лише доставити Кам'яне Кільце до Громдама й оголосити ці землі нашими!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN02b4",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN02b8",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Білий ведмідь",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN02be",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лісовий ельф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN02c0",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лісовий ельф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0021",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Лавова яма",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0022",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Лавова яма",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN02c7",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зелений дракон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0028",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0029",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0030",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN02d0",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0031",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0033",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN02d3",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Дракон Філгімна",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0034",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0035",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN02d7",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Селянин",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0038",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0039",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN02da",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Селянин",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM003b",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM003d",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN02dd",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Селянин",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN02e0",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Селянин",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0042",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0043",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0044",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN02e6",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Дроктальф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0047",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN02ea",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лісовий ельф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN02ec",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лісовий ельф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN02f8",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN02fb",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Келтарк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM005c",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM005d",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0062",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0318",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Титан",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0082",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0322",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Білий ведмідь",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0323",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Білий ведмідь",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0329",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лісовий ельф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN032c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кентавр-списник",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN032d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кентавр-списник",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0095",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Павуче лігво",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM009c",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0342",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Списоносець",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00ad",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00b0",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00b3",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0355",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Русалка",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0357",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Русалка",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN035a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Червоний дракон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN035b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Майстер головорізів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN035d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Русалка",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0363",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Культист",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00c5",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Палаюче місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00c7",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00c8",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00c9",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00ca",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00cb",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00cc",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00cd",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00ce",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00cf",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00d0",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0370",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Русалка",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00d1",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00d2",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0375",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Майстер головорізів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00d6",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00d7",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00d8",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00da",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00dd",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00de",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN037e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Володар ельфів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00df",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00e0",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00e2",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0382",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Володар ельфів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00e3",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00e4",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00e5",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00e6",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00e7",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00e9",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00eb",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN038c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Майстер головорізів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00f0",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Стіна",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00f2",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Стіна",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00f3",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Стіна",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00f4",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00f5",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN0396",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Скельний велетень",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00f7",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00f8",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00f9",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00fa",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN039a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Валькірія",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00fb",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00fc",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00fd",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00fe",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM00ff",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Обеліск",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0100",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Палаюче місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN03a5",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Дам'єн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN03a6",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Телльру",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220UN03a7",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гоар",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0108",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет на палі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM010a",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет на палі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM010b",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет на палі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM010c",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет на палі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM010d",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет на палі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0113",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0114",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0115",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0116",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0117",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0118",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Дім Гірських Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0119",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Дім Гірських Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM011a",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM011b",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Дім Гірських Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM011c",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Лід",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM011d",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Лід",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0121",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Обеліск",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0122",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Лавова яма",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0123",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Лавова яма",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0124",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійський дім",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0125",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійський дім",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0126",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійський дім",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0127",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійський дім",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0128",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійський дім",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0129",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійський дім",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM012a",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійський дім",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM012b",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійський дім",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM012d",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійський дім",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0132",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет на палі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0133",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет на палі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0134",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Цвинтар",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0135",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійський дім",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0137",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0138",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0139",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM013a",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM013c",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійський дім",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM013d",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійський дім",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM013e",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійський дім",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM013f",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Статуя Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0140",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0142",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0143",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0144",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0145",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0146",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0147",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0148",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0149",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM014a",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM014b",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM014c",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM014d",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM014e",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM014f",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0150",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0151",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0152",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0153",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0154",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0155",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Статуя Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0156",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Фонтан",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0157",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0158",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0159",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM015a",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM015b",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM015c",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM015d",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM015e",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM015f",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Лавова яма",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0160",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Лавова яма",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0161",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Лавова яма",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0162",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Лавова яма",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0163",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0164",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Стіна",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0165",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Стіна",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0166",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Стіна",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0167",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Стіна",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0168",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0169",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM016a",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM016b",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Стіна",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM016c",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM016d",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM016e",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM016f",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0170",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0171",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0172",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійський дім",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0173",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійський дім",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0174",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійський дім",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0176",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Статуя Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0177",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Статуя Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0178",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Стіна",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0179",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM017a",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM017b",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Стіна",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM017c",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM017d",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM017e",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Лід",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM017f",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Лід",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0180",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Лід",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0181",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0182",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0183",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0184",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0185",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0186",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0187",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0188",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0189",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM018a",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM018b",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM018c",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Цвинтар",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM018d",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Криниця",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM018e",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM018f",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0190",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0191",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0192",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0193",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Фонтан",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0194",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0195",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0196",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Цвинтар",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0197",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет на палі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0198",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вівтар",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM0199",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет на палі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM019a",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет на палі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM019b",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Скелет на палі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM019c",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Стіна",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM019d",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Стіна",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM019e",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01a0",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01a1",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01a2",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01a3",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01a4",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01a5",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01a6",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01a7",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Нейтральне житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01a8",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01a9",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Житло",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01aa",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01ab",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01ac",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01ad",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01ae",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01af",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01b0",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01b1",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01b2",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01b3",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01b4",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01b5",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01b6",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01b7",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01b8",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01b9",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01ba",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01bb",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01bc",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01bd",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01be",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01bf",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01c0",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01c1",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01c2",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01c3",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01c4",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01c5",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01c6",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01c7",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01c8",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01c9",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01ca",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01cb",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01cc",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01cd",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01ce",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01cf",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01d0",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01d1",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Водорості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220MM01d2",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вулкан",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220LO0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява ельфів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220LO0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220LO0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява людей",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220LO0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява драконів ельфів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220LO0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Прибрати гори",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220LO0006",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Предмет для Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220LO0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "предмет для Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220LO0008",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "предмет для нежиті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220LO0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Історія кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220RU0002",
+      "ID_STRING": "TITLE",
+      "TEXT": "Гроціана",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220RU0003",
+      "ID_STRING": "TITLE",
+      "TEXT": "Чотар",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220RU0004",
+      "ID_STRING": "TITLE",
+      "TEXT": "Ідрас",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220RU0005",
+      "ID_STRING": "TITLE",
+      "TEXT": "Градовий Камінь",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220RU0006",
+      "ID_STRING": "TITLE",
+      "TEXT": "Сади Нексусіса",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220RU0007",
+      "ID_STRING": "TITLE",
+      "TEXT": "Гавань",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220RU0008",
+      "ID_STRING": "TITLE",
+      "TEXT": "Застава Райс",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220RU0009",
+      "ID_STRING": "TITLE",
+      "TEXT": "Ангівівар",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220RU000a",
+      "ID_STRING": "TITLE",
+      "TEXT": "Асмаль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220RU000b",
+      "ID_STRING": "TITLE",
+      "TEXT": "Храм-палац",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220RU000c",
+      "ID_STRING": "TITLE",
+      "TEXT": "Аженкур",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220RU000d",
+      "ID_STRING": "TITLE",
+      "TEXT": "Ітаадор",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220FT0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Фелґор",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220FT0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Саторія",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220FT0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гірзм",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220FT0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гішана",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220FT0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ліф Вонсбург",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220FT0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вінусо",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220FT0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Телос",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220FT0008",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Дранлан",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220FT0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Овмос",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220FT000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Громдам",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220FT000c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Асмара",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220FT000d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Траторія",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220FT000e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто Північний Гаман",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S220SC0000",
+      "ID_OBJECT": "S220FT000f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Маргілла",
+      "SEQ_NUM": 0
+    }
+  ]
+}

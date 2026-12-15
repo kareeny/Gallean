@@ -1,0 +1,4485 @@
+{
+  "formatVersion": 1,
+  "rows": [
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0000",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Табір Реггена",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0000",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Без болю немає здобутку.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0001",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Вежа Отона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0001",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "У мене є потужні закляття за розумну ціну.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0002",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Вежа Нібора",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0002",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "У мене є кілька потужних нових заклять, які можуть тебе зацікавити.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0003",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Крамниця Аллара",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0003",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Купуйте зілля! ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0004",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Табір Ґаннера",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0004",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Тут тренувалися найвидатніші воїни королівства.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0005",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Вежа Іґґара",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0005",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "У мене є потужні закляття за розумну ціну.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0006",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Табір Кулдера",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0006",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Заходьте, я зроблю гідних воїнів із ваших кволих солдатів.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0007",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Вежа Ундерика",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0007",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Я володію багатьма магічними заклинаннями.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0008",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Табір Кулдера",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0008",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Заходьте, я зроблю гідних воїнів із ваших кволих солдатів.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0009",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Крамниця Туріна",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0009",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Погляньте на мій товар — можливо, вас щось зацікавить.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI000a",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Вежа Отона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI000a",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Думаю, моя магічна бібліотека може вам допомогти.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI000b",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Крамниця Аллара",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI000b",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Мій товар може допомогти вам у вашому квесті.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI000c",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Крамниця Ебхона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI000c",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Мій товар — найкращий у цьому краї.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI000d",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Табір Іґґара",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI000d",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Тут тренувалися найвидатніші воїни королівства.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI000e",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Крамниця Саллата",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI000e",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Мій товар — найкращий у цьому краї.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI000f",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Табір Реггена",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI000f",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Гей, хлопці! Потрібне тренування?",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0010",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Табір Ебгона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0010",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Я тренуватиму твоїх воїнів за плату.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0011",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Табір Реггена",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0011",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Без болю немає здобутку.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0012",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Табір Реггена",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SI0012",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Заходьте, я зроблю гідних воїнів із ваших кволих солдатів.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орки_нападають_на_ельфів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орки_нападають_на_ельфів2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Атака_орків3",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Атака_орків4",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк_5",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк6",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0006",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Попередження_ельфів_про_дракона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орки8",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0008",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Павуки",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто_Трент_дракон ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO000a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вежа_істот ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява_павуків2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO000c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява_Імперії ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO000d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява_Гірських_кланів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO000e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява_Легіонів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO000f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява_павуків3 ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0010",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява_тролів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0011",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Територія_ВЛР1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0012",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Оборона_ельфів_ВЛР",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0013",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ельфи_ВЛР 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0014",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява_ВЛР2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0015",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "В'язня_звільнено_ельфами",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0016",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ельфи_Морґана",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0017",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Оборона дракона ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0018",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Оборона_ВЛР3",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0019",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Оборона_ВЛР3Арагон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO001a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Земля_орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO001b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Анґус_вівтар_Метусема",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO001c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Анґус_отримує_дракона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO001d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ельфійський_барон_вільний",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO001e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Занепала_чеснота_орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO001f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ватажок_Занепалої_чесноти_ельфів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0020",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Оборона_ВЛР 3",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0021",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "З'являється Анґус",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0022",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Король_кланів_приєднується_до_ельфів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0023",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "місцевість1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0024",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "місцевість2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0025",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місцевість 3",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0026",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "місцевість4",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0027",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "МісцевістьЕльфи",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0028",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "МісцевістьЛегіони",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0029",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "МісцевістьЛегіони2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO002a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "МісцевістьЛегіони4",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO002b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "МісцевістьЛегіони5",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO002c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Атака Легіонів 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO002d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Атака Легіонів 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO002e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Атака Легіонів 3",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO002f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "ЦілющіВоди1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0030",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Цілющі Води 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0031",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "LegionsterrainA",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0032",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "LegionsterrainB",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0033",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "LegionsterrainC",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0034",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "LegionsterrainD",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0035",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Тролі Морґани",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0036",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Людожер Ньюкасла",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0037",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк Занепалої Чесноти",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0038",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Довіра Галлеана",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0039",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вороги Шаленого Молота",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO003a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "примарні_вовки_шаленого_молота",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO003b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Пастка_ельфів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO003c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лють варварів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO003d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Штурм руїн Легіонами",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO003e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява дракона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO003f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Штурм міста драконів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0040",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Напад_Легіонів_на_ельфів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0041",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Історія_ельфів1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0042",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орча траншея",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0043",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "ВЛР_атакує",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0044",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гори_геть1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0045",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "гори_геть2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0046",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "гори_геть3",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0047",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "гори_геть4",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0048",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Штурм Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0049",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Утер",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO004a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "утер2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO004b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "гори_геть6",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO004c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Атака_Шаленого_Молота2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO004d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Прибула_допомога_ельфам",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO004e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "зрушити_гори",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO004f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "ЛегіониЕльфи",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0050",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Дракон_атакує_ельфів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0051",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Пастка Шаленого Молота 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261LO0052",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Шалений Молот 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0000",
+      "ID_STRING": "TITLE",
+      "TEXT": "Вежа грифонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0001",
+      "ID_STRING": "TITLE",
+      "TEXT": "Кентавр Галлеана ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0002",
+      "ID_STRING": "TITLE",
+      "TEXT": "Мастаба, Володар Небес",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0003",
+      "ID_STRING": "TITLE",
+      "TEXT": "Небесне лігво ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0004",
+      "ID_STRING": "TITLE",
+      "TEXT": "Святилище Галлеана ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0005",
+      "ID_STRING": "TITLE",
+      "TEXT": "Примара виверни ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0006",
+      "ID_STRING": "TITLE",
+      "TEXT": "Вежа скелетів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0007",
+      "ID_STRING": "TITLE",
+      "TEXT": "Руїни орків ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0008",
+      "ID_STRING": "TITLE",
+      "TEXT": "Схованка гоблінів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0009",
+      "ID_STRING": "TITLE",
+      "TEXT": "Лісовий пасткар ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU000a",
+      "ID_STRING": "TITLE",
+      "TEXT": "Вогняне лігво драконів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU000b",
+      "ID_STRING": "TITLE",
+      "TEXT": "Пертін",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU000c",
+      "ID_STRING": "TITLE",
+      "TEXT": "Лісовий звір ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU000d",
+      "ID_STRING": "TITLE",
+      "TEXT": "Старі тролі ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU000e",
+      "ID_STRING": "TITLE",
+      "TEXT": "Покинуті руїни",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU000f",
+      "ID_STRING": "TITLE",
+      "TEXT": "Вежа тролів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0010",
+      "ID_STRING": "TITLE",
+      "TEXT": "Прокляті зали",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0011",
+      "ID_STRING": "TITLE",
+      "TEXT": "Пертін",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0012",
+      "ID_STRING": "TITLE",
+      "TEXT": "Прокляті зали",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0013",
+      "ID_STRING": "TITLE",
+      "TEXT": "Лігво шаманки",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0014",
+      "ID_STRING": "TITLE",
+      "TEXT": "Зачарована вежа вовків ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0015",
+      "ID_STRING": "TITLE",
+      "TEXT": "Лігво смерті",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0016",
+      "ID_STRING": "TITLE",
+      "TEXT": "Лігво ящерів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0017",
+      "ID_STRING": "TITLE",
+      "TEXT": "Храм старійшини гоблінів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0018",
+      "ID_STRING": "TITLE",
+      "TEXT": "Пертін",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0019",
+      "ID_STRING": "TITLE",
+      "TEXT": "Болотяні чертоги",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU001a",
+      "ID_STRING": "TITLE",
+      "TEXT": "Лісова вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU001b",
+      "ID_STRING": "TITLE",
+      "TEXT": "Річковий храм",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU001c",
+      "ID_STRING": "TITLE",
+      "TEXT": "Сховок",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU001d",
+      "ID_STRING": "TITLE",
+      "TEXT": "Вежа істот ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU001e",
+      "ID_STRING": "TITLE",
+      "TEXT": "Храм гоблінів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU001f",
+      "ID_STRING": "TITLE",
+      "TEXT": "Вежа оракула",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0020",
+      "ID_STRING": "TITLE",
+      "TEXT": "Темна вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0021",
+      "ID_STRING": "TITLE",
+      "TEXT": "Храм виверн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0022",
+      "ID_STRING": "TITLE",
+      "TEXT": "Ліс драконів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0023",
+      "ID_STRING": "TITLE",
+      "TEXT": "Вежа приреченості",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261RU0024",
+      "ID_STRING": "TITLE",
+      "TEXT": "Руїни Легіону",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Проспер",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Замок Авонія",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Делос",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лісовий замок",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто Морґана",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ґаллімар",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT0006",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Хумпала",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Королівство орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT0008",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ньюкасл",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Замок Авонія",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT000a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Довіра Галлеана ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Соренбурґ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT000c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Таура",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT000d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Занепала чеснота",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT000e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто чемпіонів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT000f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Оденбурґ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT0010",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Фрондбурґ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT0011",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Форт Рейвен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT0012",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Замок Лісового Вовка",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT0013",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто Зеленого Лісу ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT0014",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гейвен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT0015",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Замок варварів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT0016",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орча траншея",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT0017",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто Лісового Дракона ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261FT0018",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто Фокс",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SR000d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чорний павук ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SR000e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SR000f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лісові вовки ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SR0010",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ельфи ВЛР",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SR0011",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Легіони Проклятих ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261SR0012",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орди Нежиті ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Людожер Короля ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Старійшина орків ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0006",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Тролі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Наступ людожерів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0008",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Циклоп",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ворамель",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM000a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Годфруа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Атаульф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM000c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вождь орків і старійшина ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM000d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський чорний павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM000e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зелений дракон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM000f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський чорний павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0010",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0011",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Аґроторн ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0012",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Алімінделл",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0013",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Баронеса Морґана ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0014",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Володар ельфів Араґон ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0015",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Атака орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0016",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Анґус",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0017",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Барон Есніллен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0018",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Адест",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0019",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Аеса",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM001a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Володар ельфів Ароґас",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM001b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Король гномів Шалений Молот ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM001c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Демон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM001d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Астерот",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM001e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Тіамат",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM001f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Людожер Морґани",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0020",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль із Ньюкасла",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0021",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вождь орків Занепалої Чесноти",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0022",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орки та гобліни-лучники",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0023",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Примарні вовки",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0024",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Аркіллен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0025",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Архідиявол Ґенкрол",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0026",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вартові Зеленого дракона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0027",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Арґоморн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0028",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Заґамон із Проклятих ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0029",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Слуга старійшини гоблінів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM002a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Арміліс Віддана  ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM002b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Аремовер",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM002c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захисники Баалгу",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM002d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захисник Кагата",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM002e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захисник Заоріша",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM002f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Грішники Саґота",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0030",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Анґермор",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0031",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Елізіум ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0032",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Герцог Беґрот",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0033",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чорний дракон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261TM0034",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Небірос",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Годфруа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Альдерик",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Генкроль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Еборен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN003a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Циклоп",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN003c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN003e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0041",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0045",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0051",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0056",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Циклоп",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0059",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN005c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN005f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0060",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0062",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0064",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Циклоп",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0066",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0067",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0069",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN006c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN006f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0073",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0075",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Циклоп",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0077",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261PL0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нейтрали",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261PL0000",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Немає опису раси",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261PL0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Годфруа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261PL0001",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "У молодості цей могутній володар вистояв проти армії пекла і самотужки переміг її, запечатавши браму, з якої вона виходила. Після цього він став правителем свого королівства.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261PL0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кагнерік",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261PL0002",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Найвищий володар серед гномів, він відомий своєю запеклістю в бою та мужністю перед лицем переважаючих сил. Якось він бився сім днів і ночей проти могутнього червоного дракона АРФУРУЗОНА, щоб зрештою перемогти його.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261PL0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Маурезен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261PL0003",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Кожна дитина тремтить, почувши це найганебніше ім'я. Ця володарка пекла відома своєю жагою крові. Кажуть, одного разу вона з'їла тисячу рабів на бенкеті, який Бетрезен влаштував на честь перемоги над королівством світла.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN007b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261PL0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Сівідд",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261PL0004",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ветеран боротьби за повернення слави ельфів; ніхто не входить до лісу без його відома.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0086",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Баалу",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN008a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Торн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN008b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN008e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0090",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN00ad",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Екрезем",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN00b0",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Тотґель'їр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN00b5",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ела'ах",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN00e9",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN00f2",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN00fb",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гоблін",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0101",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0105",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0107",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN010a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN010d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський чорний павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN010f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0111",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський чорний павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0112",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський чорний павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0113",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський чорний павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0114",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський чорний павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0118",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0119",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN011a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовкулака",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN011e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN011f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0120",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0121",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Циклоп",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0126",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0127",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN012c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0131",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN013b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN013c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0141",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Циклоп",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0146",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ангел",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0149",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Тамілаш",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0158",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зелений дракон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN015b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Червоний дракон-захисник",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN015e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Магот",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0163",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Райнон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0168",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вотерім",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN016e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0170",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0173",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0176",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN017c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0185",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зелений дракон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0187",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Циклоп",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN018c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0192",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Еборен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0196",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ерарик",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN019a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Конрад",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN019f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Таґот",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "ОркиАтакуютьЕльфів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "ОркиАтакуютьЕльфів2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Старійшина_орків ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01a4",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зелений дракон із Лісу ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орки_тролі_день12",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Атака_циклопів_орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01a6",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вартовий Лісу Зеленого дракона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Наступ_людожерів_орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0006",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Увімкнути_більше_атак_орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01a8",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Сіллен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Атака_орків3",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0008",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Увімкнути_атаку_орків3",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Атака_орків4 ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV000a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Увімкнути_атаку_орків4",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Наступ людожерів орків ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV000c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява_людожера_біля_Трентфоллс",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01ae",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Оллен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV000d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Увімкнути_появу_орків_Трент",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV000e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк6",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV000f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява_орків_Ґілґам",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0010",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява_орків5 ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0011",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Наступ_людожерів_орків_день12",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0012",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Попередження_ельфів_про_вогняного_дракона ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0012",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Про це лігво ходять легенди в цій частині лісу. Перші поселенці назвали ці місця Драконячим Лісом. Драконів було багато, а потім одного дня з невідомої причини більшість просто зникла. Деякі дракони лишилися.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0014",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Розташування_старійшини_орків_8",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0015",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Павуки_Довіри_Галлеана",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0016",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Довіра Галлеана ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0016",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ельф-оракул \n\"Ми впали! Це місто більше не наше, і прокляття впаде на його володаря. Наш господар випустить павуків і своїх відданих у напад! Ви припустилися страшної помилки.\" \n",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0017",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Дракон_у_Орчій_траншеї ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0018",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Текст_Орчої_траншеї",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0018",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Брудні циклопи! Ці потвори ніколи не заспокояться. Наша присутність у цьому лісі дуже розлютила циклопів і тролів. Вони не вгамуються. Але й ми теж: Союз житиме й битиметься день за днем!\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0019",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вежа_істот_ельфів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0019",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Вежа істот — жорстоке місце. Багато наших загинуло тут. Не знаю, що всередині. Якщо ми й справді вирішимо увійти, краще бути готовими до всього.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV001a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява_павуків2 ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01bc",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV001b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява_павуків2 ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV001e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява Імперії ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01c0",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський чорний павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV001f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява Гірських кланів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01c2",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський чорний павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0021",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява_Легіонів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01c3",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Циклоп",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0022",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський павук ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0023",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Атака_тролів_орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0024",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Увімкнути_атаку_тролів_орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0025",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Оборона ельфів ВЛР ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0025",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Ми мусимо стежити за кожним кроком! Ліс має очі й стежить за нами! Вороги всюди — чекають, поки ми станемо вразливими, щоб напасти! Я відчуваю: за нами спостерігають просто зараз!\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0026",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява_ВЛР2 ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0026",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Я не можу позбутися відчуття, що за нами стежать! Вороги можуть ударити будь-якої миті!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01c9",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Торн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0028",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Морґана_ельфів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0028",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Це місто першим упало перед орками та їхніми поплічниками. Кажуть, Морґану прикуто в підземеллі. Ходімо туди й покажемо цій погані, що Союз не терпітиме такого поводження.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0029",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто_Морґана ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0029",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Баронеса Морґана \n\"Дякую, що звільнили мене з в'язниці. Орки сповнені рішучості знищити Союз. Мене вдарив троль ззаду. Я отямилася вже в мерзотній камері. Ми мусимо поспішити, поки орки не наростили сили!\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0029",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Ось, візьми це. Я готова битися поруч із вами. Боюся, напад триватиме. Ми мусимо захистити столицю. Якщо зазнаємо невдачі, орки знищать Союз!\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV002a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Оборона_дракона_ельфів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV002a",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Слухайте, ви чули? Ці ліси сповнені ворожих істот. Краще приготуватися до бою.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01cc",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вождь варварів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV002b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Оборона_ВЛР3_ельфів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV002b",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Володар ельфів Араґон з ВЛР \n\"Мерзенні грішники! Ви наважилися увійти до цього лісу, не віддавши належної шани всемогутньому володареві ельфів. Я — обраний. Можливо, ви й перемогли Анґуса! Ви сильні, цього не відніму. Але поруч зі мною ви — ніщо!\" \n",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV002e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Оборона_землі_орків ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV002f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Увімкнути_землю_орків ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0030",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Червоний_дракон_Анґуса",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01d2",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Пасткар",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0031",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Анґус_приєднується_до_Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0032",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орки_залиште_столицю_в_спокої",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0033",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто_Ньюкасл_ЗвільнитиБарона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0033",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Тяжка, але славна перемога! Скоро ми зламаємо хребет оркам і тролям. Обшукаємо в'язниці — можливо, хтось із наших ще живий!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0033",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Барон Ньюкасла \n\"О, дякую, що звільнили моє місто. Я відбивався від ворогів, як міг. Але зрештою вони мене перемогли. Ми мусимо не дати цьому місту впасти знову. Я зроблю все, щоб служити Союзу.\" \n",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0033",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Барон \n\"Я служитиму Союзу, доки це місто під захистом Союзу. Того дня, коли воно впаде до ворогів, я перегляну нашу домовленість. Але зараз мій лук служить вашій справі, і я вдячний.\" \n",
+      "SEQ_NUM": 2
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01d5",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вождь варварів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0034",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Занепала_чеснота_орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0035",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Увімкнути_Занепалу_чесноту_орків ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01d8",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Шаманка",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0037",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто Занепала Чеснота ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0037",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Занепала Чеснота впала перед могутністю Союзу! Сьогодні ми здобули велику перемогу й пожнемо плоди. Орків та інших мерзенних істот дуже ослаблено!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0037",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Володар лісу Адест із міста Занепала Чеснота \n\"Ваша велика перемога звільнила мене. Я віддаю вам свій меч і слово, що присвячу життя Союзу! Хай живе Союз і смерть тим, хто стане на нашому шляху!\" \n \n",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0038",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Оборона_ВЛР_ельфів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0038",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Щось мене непокоїть. Тут щось не так! Ми маємо бути напоготові — це ворожі землі!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0038",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Адест  \n\"Союз слабкий! Я постаю перед вами як жінка влади. П'ята колона постане, і любов Галлеана до нас зрівняється з його люттю до всіх наших ворогів! Галлеан хворий — такі слабкі ельфи, як ви, зробили його кволим!\" \n",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV003b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "З'являється Анґус",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV003b",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Анґус  \n\"Клянуся, я зроблю все, щоб убити кожного члена Союзу. Я правитиму всіма! Союз буде знищено моєю рукою!\" \n",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV003c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Послідовники_Анґуса1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV003c",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Барон \n\"Я чую поклик, мій володарю! Я підніму лук і битимуся з нашими ворогами!\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV003c",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Баронеса \n\"Ми чекали на тебе, мій володарю. Я прикличу небеса, щоб знищити наших ворогів. Я чула твій поклик, чула голос уночі! Союз має бути знищено!\" \n",
+      "SEQ_NUM": 5
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01de",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV003d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Анґус_володар_ельфів_ароґас",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV003e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Король_гномів_у_Метусемі_ельфи",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV003e",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Король гномів Шалений Молот \n\"Силою Вотана я знищу це святилище зла!\"  \n\n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01e1",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0041",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто_ельфи_кланові_союзники ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0041",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Король гномів Шалений Молот \n\"Ти добре впорався! За знищення міст орків я та Гірські клани приєднаємося до твоєї справи, щоб стерти зло з цих земель!\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0041",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Розбійник \n\"Це добра новина! Але боюся, наших проблем стане лише більше. Я певен, що Легіони Проклятих не зрадіють цьому договору! Ми маємо бути готові до найгіршого. Наша захисниця Іллюміель досі слабка.\" \n",
+      "SEQ_NUM": 4
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0041",
+      "ID_STRING": "OBJECT_TXT",
+      "TEXT": "Переконайся, що Анґуса переможено. Неважливо, хто його здолає, головне — щоб він загинув. Приведи короля гномів Шаленого Молота до Вівтаря Метусема, щоб зруйнувати його.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0042",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лють Анґуса ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0042",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Анґус \n\"Я відчуваю, як крізь мене тече нечестива сила. Усі, хто знехтував моїм покликом, згорять!\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0043",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місцевість_Легіонів_Анґуса",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0044",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Атаки_Легіонів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0045",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Цілющі Води 1 ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0046",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Цілющі Води 2 ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01e8",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0047",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ельфи_союз_з_імп_кланами",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0047",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Старійшина \n\"Ми укладемо мир і пробачимо всі минулі вчинки. Щоб вижити, ми мусимо принести кров Утера на вівтар разом із королем гномів Шаленим Молотом, який прибуде лише після завоювання п'яти міст.\" \n",
+      "SEQ_NUM": 2
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01e9",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01ea",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0049",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місцевість Легіонів Анґуса 2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV004a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто_Морґана_людожери",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01ec",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01ed",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV004c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто_Ньюкасл_троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01ee",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV004d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто_Занепала_Чеснота_Вождь",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01ef",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01f0",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV004f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява_орків_Довіра_Галлеана ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01f1",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0050",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Примарні_вовки_Шаленого_Молота ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01f2",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0051",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Увімкнення_Шаленого_Молота",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0052",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Пастка_ельфів_Аркіллен ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0052",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Стій! Я щось почув. Покажися, я знаю, що ти тут. Союз наказує тобі показатися.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0052",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Аркіллен  \n\"Як же я ненавиджу Союз. Чуєте ви поклик, як ми? Чуєте, як він кличе пролити кров по землі? Я чую. Я чую поклик нашого володаря. А ви обираєте його ігнорувати! За це вам не вийти звідси!\" \n",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0054",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лють варварів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01f6",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Сіллен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0055",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Атака_архидиявола_Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0056",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Руїни Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0056",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Ці мерзенні істоти не варті ділити з нами цю землю! З досвіду знаю: Легіони повернуться! Ми мусимо пильнувати!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0057",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ельфи_Перемога_Шалений_Молот ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0057",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Король гномів Шалений Молот \n\"Силою Вотана я вражу це місце зла!\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0058",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Смерть_Анґуса_вмикає_перемогу",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0058",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Анґус \n\"Можливо, цього разу я переможений. Але Легіони Проклятих обіцяли мені вічне життя. Я не заспокоюся, доки Союз не буде розбитий. Галлеан говорить до мене й хоче помсти!\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01fa",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Еборен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0059",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Оборона Зеленого дракона ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV005b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Штурм_міста_драконів_ельфами",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV005b",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Аґроторн \n\"Це місто наше! Ми — справжні ельфи! Невіруючі, як ви, ніколи не почують поклику. Вночі наш володар кличе нас, Галлеан хоче, щоб текла кров. Я чую його голос. Я чую, як він кличе мене! Союз приречений!\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV005c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Атака_Заґамона_Легіонів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV005c",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Заґамон із Проклятих \n\"Анґус сказав нам, що ваш захисник слабкий. Настав час Легіонам знищити Союз!\" \n",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV005d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Історія ельфів 1",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV005d",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Іллюміель \n\"Хаос нашого попереднього конфлікту ослабив мене. Я не можу захистити нашу столицю сама. Мені потрібна допомога, залиш частину ельфів позаду. Інакше столиця впаде. Звістка про мою слабкість розійшлася. Орки вже в дорозі!\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV005d",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Іллюміель \n\"Нам потрібна допомога! Орки контролюють низку міст. Три найважливіші з них — Занепала Чеснота, Ньюкасл і Морґана. Захопи ці міста, і ми послабимо їхній наступ.\" \n",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN01ff",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV005e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто_Ельфи_Морґана+Ньюкасл",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV005e",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Іллюміель \n\"Я задоволена твоїм поступом. Але треба поспішати — вороги збираються. Гірські клани приєднаються до нашої справи, а король гномів Шалений Молот допоможе нам знайти джерело зла. Для цього нам потрібно захопити п'ять міст.\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV005e",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Іллюміель \n\"Міста, які ми мусимо захопити: Місто чемпіонів, Занепала Чеснота, Місто Морґана, Ньюкасл і Королівство орків. Коли всі п'ять будуть під нашим контролем, ми укладемо союз із Гірськими кланами. У цих землях нам потрібні всі союзники.\" \n",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV005f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орча_траншея_ельфів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV005f",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Ворогів безліч! Ми мусимо обережно використовувати ресурси! Ми оточені ворожими істотами. Боюся, проблем стане лише більше. Лише з допомогою Гірських кланів ми маємо шанс вижити!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0060",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто_Соренбурґ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0060",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"П'ята колона Галлеана повернулася! ВЛР сповнена рішучості знищити нашу справу. Мені набридли їхні заяви про якийсь таємний наказ нашого Володаря. З ними треба розібратися, поки вони не зруйнували Союз!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0061",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто_Кумпла",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0061",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Тут були Орди Нежиті! Вони роками були занозою в нашому боці. Має прийти час, коли ми будемо достатньо сильні, щоб знищити Мортіс та її послідовників. Лише коли Орди буде остаточно переможено, настане мир!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0204",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0063",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто Лісового Дракона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0063",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Ми все глибше в лісі! Ми мусимо подбати, щоб Шалений Молот вижив. Інакше наш похід приречений. Ані ворожий ліс, ані Легіони Проклятих не зупинять нас!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0064",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто_Гейвен ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0064",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Боїв було чимало. Місто Гейвен назвали так недарма. Сховані тут, далеко внизу, ми певний час у безпеці. Добре відпочиньмо, щоб продовжити нашу місію!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0065",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто Зеленого Лісу ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0065",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Місто Зеленого Лісу! Колись це був дім ВЛР. П'ята колона не повинна відродитися! Союз і так слабкий. Якщо переживемо цю місію, зробимо своїм обов'язком пройти всіма землями й зібрати якомога більше ельфів!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0207",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Пасткар",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0066",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Замок Лісових Вовків ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0066",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Ми вже недалеко від вівтаря. Коли дістанемося, треба зробити так, щоб король гномів зміг зруйнувати це місце!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0067",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Віддана_Арміліс_ВЛР ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0209",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вождь варварів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0069",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Атакує_Аремовер_ВЛР",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV006b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Захисники_Крові_Утера",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN020d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ілдест",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV006c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Напад Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV006e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Земля Утера ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0210",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Оук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0070",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Напад_на_Шаленого_Молота_ельфи2",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0070",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ельфи ВЛР \n\"Король гномів може й малий, але ти — найбільший дурень, якого я бачив. Гірські клани завжди заздрили ельфам. А тепер ви ще й наважилися нас знищити! Я чую, як мій володар кличе мене. Ти маєш померти!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0213",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Сола'ан",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0072",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ельфи_поразка_смерть_Шаленого_Молота",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0073",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ельфи_день3 ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0073",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Іллюміель \n\"На півдні рух. Орки ведуть підкріплення. Вони відчули, що я слабшаю. Не дай їм захопити столицю.\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0074",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Віддана Ар'яна ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0075",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Тригери Крові Утера ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0076",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Прибуття Ар'яни ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0078",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "З'являється Елізіум у ельфів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0078",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Володар лісу Елізіум \n\"Не бійтеся! Я прийшов не зраджувати Союз. Я прийшов знайти й перемогти свого брата Анґуса! Деякий час тому він збожеволів, стверджуючи, що чув поклик. Анґус повірив, що Галлеан наказав знищити невіруючих!\"  \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0078",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Володар лісу Елізіум \n\"Боюся, якщо Анґуса не зупинити, Союз буде приречений. Я вірю, що Анґус божевільний, але мене більше непокоїть темний голос, який він чує. Боюся, це кличе його Мортіс, або хтось інший.\" \n",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0079",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місцевість Утера 2 ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV007a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Утер 3",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV007b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Анґус створює Герцога ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN021d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV007c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нова_ціль_ельфів_Анґуса",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV007c",
+      "ID_STRING": "OBJECT_TXT",
+      "TEXT": "Анґус має бути знищений або Союзом, або третьою стороною. Також потрібно укласти угоду з Гірськими кланами. Король гномів Шалений Молот мусить вижити й дістатися до 'Вівтаря Метусема', де він зруйнує нечестиве святилище.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN021e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV007d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чорний_дракон_ельфів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV007e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Напад_Чорного_дракона_на_місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0220",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV007f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Текст_Королівства_орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV007f",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Орк \n\"Бийтеся! Ельфи слабкі, і їхня захисниця скоро впаде!\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV007f",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Іллюміель \n\"Не зважай на слова цього дурня! Я не маю права програти! Якщо мій замок упаде, ми програли. Дай мені той предмет, щоб я могла краще нас захистити!\" \n",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0080",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто_Фокс-Сіті ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0080",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "\"Заберімо звідси все й використаємо собі на користь!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0222",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0081",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Смерть_Анґуса_вмикає_перемогу_ельфів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0223",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0082",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поразка_ельфів_смерть_Шаленого_Молота",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0083",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Пастка Шаленого Молота 1 ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0083",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ашкаель \n\"Твоя подорож закінчиться тут, мій так званий королю! Легіони Проклятих знищать тебе на місці!\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0083",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Пекельний демон  \n\"Вічне прокляття чекає на тих, хто стане на шляху Легіонів Проклятих!\" \n \n",
+      "SEQ_NUM": 6
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0225",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Шаманка",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0084",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Шалений Молот 2 Легіони ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0085",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Шалений Молот 2 Більше вогню ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0085",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ашкаель \n\"Усі ельфи згорять! Посланець Анґус узрів майбутнє! Настає Пекельна епоха! Усі, хто бореться проти нас, згорять від нашої могутності!\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0086",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місцевість Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0228",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0087",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Підказка_перемоги_ельфів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261EV0087",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Ельф-оракул \n\"Проклята кров Утера! Галлеан хоче, щоб ми принесли цю кров на вівтар. Лише тоді матимемо шанс вижити. Кров вивільнить могутню магію, яка допоможе нам знайти й врятувати Темних ельфів!\" \n",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN022d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN022e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0233",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0234",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0235",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0236",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Циклоп",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0238",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зелений дракон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN023a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Скельний велетень",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN023d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN023f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0241",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лемвер",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0245",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лемвер",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0248",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Торн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN024b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ервілль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0253",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ушріенн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0259",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Торн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0264",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Сіллен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0268",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Аркіллен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN026e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Торн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0272",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Торн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0277",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN027d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0280",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0283",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0286",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Дракон погибелі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0288",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN028e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Андраш",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261MM0000",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вівтар Метусема",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261MM0001",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261MM0002",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Ельфійське місто",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261MM0003",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Урвище",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261MM0004",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Плато",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261MM0005",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Розлом землі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261MM0006",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Гора",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0296",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зіґреаль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261MM0007",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Урвище",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261MM0008",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Плато",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261MM0009",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Гора",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0299",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ела'ах",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261MM000a",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Павуче лігво",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261MM000b",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Розлом землі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261MM000c",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Лавова яма",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261MM000d",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Лавова яма",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261MM000e",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Лавова яма",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN029e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261MM000f",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Лавова яма",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261MM0010",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вулкан",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02a0",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261MM0011",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Вулкан",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02a1",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261MM0012",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Павуче лігво",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261MM0013",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Гора",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02a3",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02a6",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02a8",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02aa",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02ac",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02af",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02b4",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02b6",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02b8",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02bc",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02c0",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02c1",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Фістл",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02c9",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02ca",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02ce",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ееса",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02d0",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кентавр-списник",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02d4",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Торн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02d7",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02d8",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02d9",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02db",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02dd",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02df",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Акіллен",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02e2",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський чорний павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02e3",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський чорний павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02e4",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський чорний павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02e5",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02e8",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02eb",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02ee",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02ef",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02f0",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02f1",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02f5",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02f9",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN02fd",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0301",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0305",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN030a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Віддана Ар'яна ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0312",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ауґменд",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0315",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Абереграс",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0318",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Андрелла",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN031e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0321",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Циклоп",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN0324",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S261SC0000",
+      "ID_OBJECT": "S261UN032a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    }
+  ]
+}

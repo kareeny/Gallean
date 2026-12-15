@@ -1,0 +1,1755 @@
+{
+  "formatVersion": 1,
+  "rows": [
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250PL0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Нейтрали",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250PL0000",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Немає опису раси",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250PL0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Конрад",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250PL0001",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "У молодості цей могутній володар вистояв проти армії пекла і самотужки переміг її, запечатавши браму, з якої вона виходила. Після цього він став правителем свого королівства.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250PL0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Молдар",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250PL0002",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Найвищий володар серед гномів, він відомий своєю запеклістю в бою та мужністю перед лицем переважаючих сил. Якось він бився сім днів і ночей проти могутнього червоного дракона АРФУРУЗОНА, щоб зрештою перемогти його.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250PL0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Доріан",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250PL0003",
+      "ID_STRING": "DESC_TXT",
+      "TEXT": "Кожна дитина тремтить, почувши це найганебніше ім'я. Ця володарка пекла відома своєю жагою крові. Кажуть, одного разу вона з'їла тисячу рабів на бенкеті, який Бетрезен влаштував на честь перемоги над королівством світла.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN001b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Списоносець",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN001f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Пагорбовий велетень",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN002c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський чорний павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN002d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський чорний павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN002e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гігантський павук",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN002f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0030",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Злодій",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0033",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Злодій",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0036",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лута ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0041",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вождь асурів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0044",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Злодій",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN004c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0052",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лісовий ельф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN005f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Дарфіс",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0060",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кентавр-списник",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0063",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лісовий ельф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0066",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Списоносець",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0069",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Селянин",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN006d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Селянин",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0076",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Списоносець",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0078",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Селянин",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0083",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зомбі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0087",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Даконіак",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN008b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Мемілайн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN008c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Міоліна",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN00ae",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ліфорд",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN00b4",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Некромант ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN00b8",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Некромант ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN00c0",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN00c4",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN00c7",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN00d4",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Демон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN00d6",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Демон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN00d9",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Культист",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN00dc",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Демонолог ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN00e0",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Берсерк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN00e3",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Берсерк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN00e8",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Культист",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN00eb",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Примара",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN00ef",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зомбі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN00f3",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Примара",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN00f8",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Бойрро",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN00fb",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ящір",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN00fd",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ящір",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN00fe",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ящір",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN00ff",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0102",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Злодій00",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0103",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Магічний вождь орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0109",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Чемпіон орків",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN010c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0110",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Огр",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0112",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зомбі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0117",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовкулака",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN011b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Троль",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN011e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Демон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0124",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Берсерк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN012e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Головоріз",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN013b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вождь варварів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN013e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вождь варварів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0140",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовкулака",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0142",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зомбі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN014d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зомбі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0151",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зомбі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0159",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Дракон погибелі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN015b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0164",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Майстер головорізів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN016a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Списоносець",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN016e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Булнер",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0171",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гоблін",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0176",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гоблін",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0181",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гоблін",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0186",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0188",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Майстер головорізів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN018a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN018d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гном",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0193",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Бродульф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0195",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN019a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гном",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN019e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN01a1",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лісовий ельф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN01a6",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лісовий ельф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN01a8",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Головоріз",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN01ae",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN01b1",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN01b5",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гоблін",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN01ba",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гоблін",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN01c3",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зомбі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN01c6",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зомбі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN01c9",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зомбі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN01cf",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Головоріз",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN01d2",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гундульф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN01d5",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN01d6",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Головоріз",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN01e2",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Лісовий ельф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN01e9",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кентавр-списник",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN01ec",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Майстер головорізів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN01f0",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN01f4",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гоблін",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN01f8",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Головоріз",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN01fc",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вовк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вхід Імперії й Кланів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0000",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Демон \n\"Ви справді думаєте, що зможете тут вижити? Будь ласка, будьте моїми гостями...\"",
+      "SEQ_NUM": 3
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ціль Кланів ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ціль Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ціль Легіонів 01",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Легіони: прибрати гору",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV000a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Легіони: прибрати гору 02",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Легіони: зміна цілі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV000b",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Сордан \n\"Ха! Я відкрив двері Лабіринту! Ваша справа програна, потвори!\"",
+      "SEQ_NUM": 2
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV000b",
+      "ID_STRING": "OBJECT_TXT",
+      "TEXT": "Імперія та Гірські клани: захопіть столицю Легіонів \n \nЛегіони: переможіть чарівника Сордана",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV000c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ціль Легіонів 02",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV000d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Легіони: дракон до Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV000d",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Радник \n\"Це більше, ніж проста реліквія — з цим оком ми зможемо стати володарями звіра Даконіака! З такою силою під нашим командуванням ми неодмінно переможемо!\" ",
+      "SEQ_NUM": 3
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV000e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Імперія: дракон до Імперії",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV000e",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Радник \n\"Благословенний Всевишній Отче! З цією дрібною цяцькою ми зможемо керувати грізним Даконіаком!\"",
+      "SEQ_NUM": 3
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV000f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Клани: дракон до Кланів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV000f",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Радник \n\"З цією чудесною дрібничкою ми зможемо керувати могутнім Даконіаком, сер!\"",
+      "SEQ_NUM": 3
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0013",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Імперія й Клани: селянин у перевертня",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0013",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Селянин \n\"Я... я... скоро помру... Я надто слабкий! П... Прошу, допоможіть нам!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0014",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Імперія: людський наказ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0014",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Списник \n\"Я маю наказ нікого не пропускати тут. У вас два варіанти. Перший — розвернутися й піти назад тією ж дорогою. Другий чекає на кінці мого списа.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0015",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Клани: наказ гнома",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0015",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Пагорбовий велетень \n\"Вам не можна проходити. Тримайтеся подалі або буде боляче — дуже.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0017",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гном-зомбі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0017",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Бойрро \n\"Будь ласкааа... ідіть. Я не знаю, що вони зі мною зробили. Я не хочу вам шкодити!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV001a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": " Закляття старого чарівника",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV001a",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Старий Гісдерон \n\"Я дуже старий і помираю. Краще піти у вогні, ніж зів'янути. Поспішайте, я використаю свій останній подих, щоб допомогти вам!\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV001d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Легіони: закляття старого чарівника проти Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV001d",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Старий чарівник \n\"Ви відчуєте останній укол цього старого перед смертю!\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV001f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Імперія й Клани: підказка про чарівника",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV001f",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Злодій \n\"Якщо вам потрібна допомога, знайдіть Чарівника. Його можна знайти між двома водоспадами, трохи на захід від Забутих Пагорбів. Тільки не кажіть, що це я вам сказав.\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0021",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк-чемпіон багаторазовий",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0021",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Орк \n\"Ха-ха-ха! Хочете гратися? Я попереджаю, орк грає дуже жорстко! Я граю найжорсткіше!\" ",
+      "SEQ_NUM": 2
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250SI0000",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Вежа Отона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250SI0000",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Думаю, моя магічна бібліотека може вам допомогти.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250SI0001",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Табір Еббона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250SI0001",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Варвари — найкращі найманці.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250SI0002",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Крамниця Ебхона",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250SI0002",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Погляньте на мій товар — можливо, вас щось зацікавить.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0024",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк багаторазовий 01",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250SI0003",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Крамниця Верріка",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250SI0003",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Мій товар — найкращий у цьому краї.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250SI0004",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Крамниця Лергема",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250SI0004",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Погляньте на мій товар — можливо, вас щось зацікавить.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0026",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Орк багаторазовий 02",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250SI0005",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Крамниця Лергема",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250SI0005",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Усе, що я маю, продається.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0027",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Атака троля Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0027",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Король орків \n\"Ви забрали наші гори! Ви ставитеся до нас, як до псів! Годі! Тепер ви будете їжею для мого троля!\"  ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250SI0006",
+      "ID_STRING": "TXT_TITLE",
+      "TEXT": "Крамниця Саллата",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250SI0006",
+      "ID_STRING": "TXT_DESC",
+      "TEXT": "Погляньте на мій товар — можливо, вас щось зацікавить.",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0028",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява гаргульї Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0028",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Оніксова гаргулья \n\"Вам потрібна допомога!\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0029",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Легіони: прибрати гору",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV0029",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Баронеса \n\"Брами відкриті, час розширювати нашу владу.\"",
+      "SEQ_NUM": 3
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV002d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вхід дракона Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV002d",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Демон \n\"Годі хитрощів. Знищіть їх!\"",
+      "SEQ_NUM": 1
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV002e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява 01",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250EV002e",
+      "ID_STRING": "POPUP_TXT",
+      "TEXT": "Смерть \n\"Я підійму свою мертву армію, щоб знищити вас усіх.\"",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "вхід",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Дракон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "наказ людям",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "наказ гному",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "суха земля 01",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0006",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "суха земля 02",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "прибрати гору 01",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0008",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "прибрати гору 02",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "селянин у перевертня",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO000a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "гном у перевертня",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "старий чарівник",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO000c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "закляття СЧ 01",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO000d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "закляття СЧ 02",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO000e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Старий чарівник проти Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO000f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Хдва",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0010",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Хдва 02",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0011",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Хтри 01",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0012",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Хтри 02",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0013",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Хтри 03",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0014",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Хчотири 01",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0015",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Хчотири 02",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250RU0000",
+      "ID_STRING": "TITLE",
+      "TEXT": "Лігво варварів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0016",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Хчотири 03",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250RU0001",
+      "ID_STRING": "TITLE",
+      "TEXT": "Вежа Іссарда",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0017",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "вартовий скарбу",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250RU0002",
+      "ID_STRING": "TITLE",
+      "TEXT": "Старий млин",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0018",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "поява чарівника",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250RU0003",
+      "ID_STRING": "TITLE",
+      "TEXT": "Млин",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0019",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "атака троля",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250RU0004",
+      "ID_STRING": "TITLE",
+      "TEXT": "Загублена церква",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO001a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "вартовий демон",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO001b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "вартовий некромант Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250RU0005",
+      "ID_STRING": "TITLE",
+      "TEXT": " Стара вежа",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO001c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "вартовий окультист Легіонів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250RU0006",
+      "ID_STRING": "TITLE",
+      "TEXT": "Розсипаний храм",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO001d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "некромант Легіонів 02",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO001e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Легіони: прибрати гору 01",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO001f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Легіони: прибрати гору 02",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0020",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Легіони: прибрати гору 03",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0021",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "ціль Легіонів 02",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0022",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява 01",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0023",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява 02",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0024",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява 03",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0025",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява 04",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0026",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява 05",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0027",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява 06",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0028",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява 07",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250LO0029",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Поява",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250FT0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вальдес",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250FT0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Скайгай",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250FT0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Володар душ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250FT0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Форджбейн",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250FT0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Каг'ялл",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250FT0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Асурабурґ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250FT0006",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Буртанія",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250FT0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Форт Коґдрін",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250FT0008",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гурієнна",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250FT0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Місто Ґартуель",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250FT000a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Північний форт",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250FT000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Південний форт",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250SR000c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Покинуті ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250SR000d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гільдія Арусавуда",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250SR000e",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Люди Забутих Пагорбів",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250SR000f",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Забутий вартовий",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250SR0010",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Гном-бунтівник",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250TM0000",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Вартовий брам",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250TM0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Ліфорд",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250TM0002",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Бойрро",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250TM0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Магічний орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250TM0004",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Магічний гоблін",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250TM0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Магічний орк",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250TM0006",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Магічний гоблін",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250TM0007",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Магічний гоблін",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250TM0008",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Магічний гоблін",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250TM0009",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Магічний гоблін",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250TM000a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Магічний гоблін",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250TM000b",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Сордан ",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250TM000c",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Оніксова горгулья",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250TM000d",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Зомбі",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0001",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Кловіс",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0003",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Трудульф",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN0005",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Баалу",
+      "SEQ_NUM": 0
+    },
+    {
+      "NO_SCEN": "S250SC0000",
+      "ID_OBJECT": "S250UN000a",
+      "ID_STRING": "NAME_TXT",
+      "TEXT": "Старий Гісдерон",
+      "SEQ_NUM": 0
+    }
+  ]
+}
